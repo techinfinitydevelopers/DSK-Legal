@@ -2,6 +2,7 @@ import { readJson, writeJson, collection } from './store.js';
 import { getSettings } from './settings.js';
 import { menu } from '../data/menu.js';
 import { slugify } from './texts.js';
+import { OFFICES } from '../../client/src/v2/officeData.js';
 
 /** Every fixed page of the site. `heading`/`lede` exist only where the page's hero can be overridden. */
 export const REGISTRY = [
@@ -62,6 +63,9 @@ export async function seoFor(pathname) {
   } else if ((m = p.match(/^\/people\/([^/]+)$/))) {
     const x = (await collection('people')).find((y) => y.slug === m[1]);
     if (x) return { ...base, title: `${x.name} — Our People — ${st.siteName}`, description: plain(x.bio?.[0], 200) || `${x.name}, ${x.level}, ${x.office}.`, ogImage: x.photo || base.ogImage };
+  } else if ((m = p.match(/^\/offices\/([^/]+)$/))) {
+    const o = OFFICES.find((x) => x.slug === m[1]);
+    if (o) return { ...base, title: `${o.title} — ${st.siteName}`, description: `DSK Legal ${o.title}: ${o.address.join(' ')} Phone ${o.phone}, email ${o.email}.` };
   } else if ((m = p.match(/^\/sectors\/([^/]+)$/))) {
     const n = menu.sectors.find((x) => slugify(x) === m[1]);
     if (n) return { ...base, title: `${n} — Sectors & Industries — ${st.siteName}`, description: `Legal advice for the ${n} sector from DSK Legal.` };

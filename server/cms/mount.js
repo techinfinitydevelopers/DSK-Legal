@@ -15,6 +15,7 @@ import { savedForms, readSubmission } from './forms.js';
 import { publicFaqs } from './faqs.js';
 import { altMap } from './media.js';
 import { reply as chatReply, publicConfig as chatConfig } from './chat/chat.js';
+import { OFFICES } from '../../client/src/v2/officeData.js';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const t = (v, n) => String(v ?? '').slice(0, n).trim();
@@ -106,7 +107,7 @@ export async function mountCms(app, dist) {
     const st = getSettings(); if (st.noindexSite) return res.status(404).type('text/plain').send('Not available');
     const saved = savedPages(); const paths = REGISTRY.filter((p) => !saved[p.id]?.noindex).map((p) => p.path);
     const [people, practice, posts, custom] = await Promise.all([collection('people'), collection('practice'), collection('posts'), collection('custom')]);
-    paths.push(...custom.filter((c) => c.published !== false && !c.noindex).map((c) => `/${c.slug}`), ...posts.filter((p) => p.published !== false).map((p) => `/knowledge/${p.slug}`), ...people.map((p) => `/people/${p.slug}`), ...practice.map((p) => `/practice/${p.slug}`), ...SECTOR_SLUGS.map((x) => `/sectors/${x}`));
+    paths.push(...custom.filter((c) => c.published !== false && !c.noindex).map((c) => `/${c.slug}`), ...posts.filter((p) => p.published !== false).map((p) => `/knowledge/${p.slug}`), ...people.map((p) => `/people/${p.slug}`), ...practice.map((p) => `/practice/${p.slug}`), ...SECTOR_SLUGS.map((x) => `/sectors/${x}`), ...OFFICES.map((o) => `/offices/${o.slug}`));
     const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${esc(origin(req, st) + (p === '/' ? '/' : p))}</loc></url>`).join('\n')}\n</urlset>`);
   });
@@ -122,6 +123,7 @@ export async function mountCms(app, dist) {
       let m;
       if ((m = p.match(/^\/people\/([^/]+)$/))) return (await collection('people')).some((x) => x.slug === m[1]);
       if ((m = p.match(/^\/sectors\/([^/]+)$/))) return SECTOR_SLUGS.includes(m[1]);
+      if ((m = p.match(/^\/offices\/([^/]+)$/))) return OFFICES.some((o) => o.slug === m[1]);
       if ((m = p.match(/^\/practice\/([^/]+)$/))) return (await collection('practice')).some((x) => x.slug === m[1]);
       if ((m = p.match(/^\/knowledge\/([^/]+)$/))) return (await collection('posts')).some((x) => x.slug === m[1] && x.published !== false);
       if ((m = p.match(/^\/([a-z0-9-]+)$/))) return (await collection('custom')).some((x) => x.slug === m[1] && x.published !== false);

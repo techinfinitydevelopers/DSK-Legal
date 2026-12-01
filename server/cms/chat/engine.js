@@ -116,8 +116,10 @@ export async function answer(message, cfg = {}) {
   const cc = chunks.find((c) => c.kind === 'contact');
   if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
     const city = cc.cities.find((c) => qw.includes(c.city.toLowerCase().split(' ').pop()) || q.toLowerCase().includes(c.city.toLowerCase()) || (/bangalore/.test(q.toLowerCase()) && c.city === 'Bengaluru') || (/delhi/.test(q.toLowerCase()) && c.city === 'New Delhi') || (/uae/.test(q.toLowerCase()) && /dubai|abu/i.test(c.city)));
+    const off = city && chunks.find((c) => c.kind === 'office' && c.office.city === city.city);
+    if (off && /\b(address|where|located|location|reach|find|directions?)\b/i.test(q)) return { reply: off.text, links: [{ title: off.office.title, url: off.url }, { title: 'Contact us', url: '/contact' }], suggestions: [], found: true, kind: 'office', matched: off.title };
     const reply = city ? `Our ${city.city} office${/\d/.test(city.note) ? `: ${city.note}` : ' — please use the Contact page for details'}. You can also email ${cc.email}.` : cc.text;
-    return { reply, links: [{ title: 'Contact us', url: '/contact' }], suggestions: [], found: true, kind: 'contact', matched: cc.title };
+    return { reply, links: [{ title: 'Contact us', url: '/contact' }, ...(off ? [{ title: off.office.title, url: off.url }] : [])], suggestions: [], found: true, kind: 'contact', matched: cc.title };
   }
   // 3) which sectors / industries
   const sc = chunks.find((c) => c.kind === 'sectors');

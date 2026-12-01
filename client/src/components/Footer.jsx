@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { mediaAlt } from '../seo.js';
+import { officeFor } from '../v2/officeData.js';
 
 /** Social icon: a link when the address is set in the dashboard (Footer). With no footer settings saved yet both icons show as plain icons; once saved, only the ones with an address show. */
 const Social = ({ label, href, configured, children }) => (configured && !href ? null : href
@@ -33,7 +34,7 @@ export default function Footer({ data, awardsHref = '/awards', teamHref = '/peop
           <h4>{data.officesTitle || 'Office Locations'}</h4>
           <ul>
             {data.offices.map((o) => (
-              <li key={o}><i className="dot" />{o}</li>
+              <li key={o}><i className="dot" />{officeFor(o) ? <a href={`/offices/${officeFor(o).slug}`}>{o}</a> : o}</li>
             ))}
           </ul>
           {!(data.social && !data.social.linkedin && !data.social.instagram) && <div className="follow">

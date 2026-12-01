@@ -7,6 +7,7 @@ import { getFaqs } from '../faqs.js';
 import { getSettings } from '../settings.js';
 import { home } from '../../data/home.js';
 import { menu } from '../../data/menu.js';
+import { OFFICES } from '../../../client/src/v2/officeData.js';
 
 const clean = (t) => String(t ?? '').replace(/\s+/g, ' ').trim();
 const norm = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -70,6 +71,7 @@ export async function getChunks() {
   const st = getSettings();
   const cities = home.offices.cities.map((c) => `${c.city}${/\d/.test(c.note) ? ` (${c.note})` : ''}`);
   add('contact', 'Offices and contact', `DSK Legal has offices in ${cities.join(', ')}. Email: ${st.contactEmail}${st.phone ? `. Phone: ${st.phone}` : ''}. You can also send a message through the Contact page.`, '/contact', { full: true, cities: home.offices.cities, email: st.contactEmail, phone: st.phone });
+  for (const o of OFFICES) add('office', `${o.title} address`, `The DSK Legal ${o.title} is at ${o.address.join(' ')} Phone: ${o.phone}. Email: ${o.email}.`, `/offices/${o.slug}`, { full: true, office: o });
   add('careers-nav', 'Careers, internships and jobs', 'You can apply for a one-month internship, or for an open position, through the application forms on our website. Both let you attach your CV. Open positions and what it is like to work here are on the Careers page.', '/careers', { full: true, extraLinks: [{ title: 'Apply for an internship', url: '/careers/internship' }, { title: 'Apply for a position', url: '/careers/apply' }] });
   add('awards-nav', 'Awards and rankings', 'DSK Legal and its lawyers are ranked and recognised by leading independent legal guides across many practice areas. The full list of rankings and awards, year by year, is on the Awards and Recognition page.', '/awards', { full: true });
 
