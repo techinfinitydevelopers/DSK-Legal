@@ -7,11 +7,14 @@ import { getFaqs } from '../faqs.js';
 import { getSettings } from '../settings.js';
 import { home } from '../../data/home.js';
 import { menu } from '../../data/menu.js';
+import { createRequire } from 'node:module';
 import { OFFICES } from '../../../client/src/v2/officeData.js';
 
 const clean = (t) => String(t ?? '').replace(/\s+/g, ' ').trim();
 const norm = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const svcId = (title) => norm(title).replace(/ /g, '-'); // anchor of a service block on a practice page (same rule as the public site)
+
+const SEED_QA = createRequire(import.meta.url)('../../data/chatqa.json').items; // curated Q&A from the firm's chatbot sheet (tracked in git, deploys with the app)
 
 /** Hand-written entries (title, text, optional link). Stored in content/chatkb.json. */
 export const getEntries = () => { const d = readJson('chatkb', null); return Array.isArray(d?.items) ? d.items : []; };
@@ -86,6 +89,7 @@ export async function getChunks() {
   }
 
   for (const q of getFaqs().items) if (q.published !== false) add('faq', q.question, `${q.question} ${q.answer}`, '/faq', { boost: 1.6, answer: q.answer });
+  for (const x of SEED_QA) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 2.2, answer: x.text, link: x.link });
   for (const x of getEntries()) if (x.published !== false) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 1.8, answer: x.text, link: x.link });
   for (const x of posts) if (x.published !== false) add('post', x.title, `${x.title}. ${x.excerpt || x.summary || ''}`, `/knowledge/${x.slug}`);
   for (const j of jobs) if (j.published !== false) add('job', j.title, `Open position: ${j.title}${j.department ? `, ${j.department}` : ''}${j.office ? `, ${j.office}` : ''}. ${j.summary || ''}`, '/careers/apply');

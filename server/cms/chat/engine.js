@@ -65,7 +65,7 @@ export async function search(q, limit = 6) {
       const idf = Math.log(1 + (ix.N - ix.df.get(t) + 0.5) / (ix.df.get(t) + 0.5));
       score += wt * idf * ((f * (k1 + 1)) / (f + k1 * (1 - b + (b * ix.docs[i].length) / ix.avg)));
     }
-    if (score > 0) { const c = ix.chunks[i]; /* the word itself counts fully, a synonym 60% */ const cov = groups.length ? groups.reduce((n, g) => n + (tf.has(g[0]) ? 1 : g.some((t) => tf.has(t)) ? 0.6 : 0), 0) / groups.length : 0; scored.push({ chunk: c, score: score * (c.boost || 1) * (0.6 + 0.4 * cov), coverage: cov }); }
+    if (score > 0) { const c = ix.chunks[i]; /* the word itself counts fully, a synonym 60% */ const cov = groups.length ? groups.reduce((n, g) => n + (tf.has(g[0]) ? 1 : g.some((t) => tf.has(t)) ? 0.6 : 0), 0) / groups.length : 1; scored.push({ chunk: c, score: score * (c.boost || 1) * (0.6 + 0.4 * cov), coverage: cov }); }
   }
   scored.sort((a, b) => b.score - a.score);
   // exact phrase bonus: the longest run of the question's own words that also appears in a passage
@@ -114,7 +114,7 @@ export async function answer(message, cfg = {}) {
   }
   // 2) offices, phone numbers, e-mail
   const cc = chunks.find((c) => c.kind === 'contact');
-  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
+  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q) && !/\b(who|which|handles?|matters?|disputes?|crime|litigation|arbitration)\b/i.test(q)) {
     const city = cc.cities.find((c) => qw.includes(c.city.toLowerCase().split(' ').pop()) || q.toLowerCase().includes(c.city.toLowerCase()) || (/bangalore/.test(q.toLowerCase()) && c.city === 'Bengaluru') || (/delhi/.test(q.toLowerCase()) && c.city === 'New Delhi') || (/uae/.test(q.toLowerCase()) && /dubai|abu/i.test(c.city)));
     const off = city && chunks.find((c) => c.kind === 'office' && c.office.city === city.city);
     if (off && /\b(address|where|located|location|reach|find|directions?)\b/i.test(q)) return { reply: off.text, links: [{ title: off.office.title, url: off.url }, { title: 'Contact us', url: '/contact' }], suggestions: [], found: true, kind: 'office', matched: off.title };

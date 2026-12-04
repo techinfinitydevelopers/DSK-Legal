@@ -77,6 +77,7 @@ export default function ChatWidget() {
                 <div className="cbw-msg">
                   {String(m.text).split('\n').map((l, j) => <p key={j}>{l}</p>)}
                   {m.links?.length > 0 && <div className="cbw-links">{m.links.map((l) => <a key={l.url} href={l.url}>{l.title} <span aria-hidden="true">→</span></a>)}</div>}
+                  {m.role === 'bot' && i > 0 && <a className="cbw-cta cbw-contact" href="/contact">Contact us</a>}
                   {m.ask && !lead && <button type="button" className="cbw-cta" onClick={() => setLead({ name: '', email: '', message: m.ask, state: '' })}>Leave a message for our team</button>}
                 </div>
                 {m.chips?.length > 0 && <div className="cbw-chips">{m.chips.map((c) => <button type="button" key={c} onClick={() => ask(c)}>{c}</button>)}</div>}
