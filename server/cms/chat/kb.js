@@ -89,7 +89,7 @@ export async function getChunks() {
   }
 
   for (const q of getFaqs().items) if (q.published !== false) add('faq', q.question, `${q.question} ${q.answer}`, '/faq', { boost: 1.6, answer: q.answer });
-  for (const x of SEED_QA) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 2.2, answer: x.text, link: x.link });
+  for (const x of SEED_QA) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 2.2, answer: x.text, link: x.link, seed: true });
   for (const x of getEntries()) if (x.published !== false) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 1.8, answer: x.text, link: x.link });
   for (const x of posts) if (x.published !== false) add('post', x.title, `${x.title}. ${x.excerpt || x.summary || ''}`, `/knowledge/${x.slug}`);
   for (const j of jobs) if (j.published !== false) add('job', j.title, `Open position: ${j.title}${j.department ? `, ${j.department}` : ''}${j.office ? `, ${j.office}` : ''}. ${j.summary || ''}`, '/careers/apply');

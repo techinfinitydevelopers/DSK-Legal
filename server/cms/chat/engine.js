@@ -148,7 +148,7 @@ export async function answer(message, cfg = {}) {
   else if (c.kind === 'practice') reply = `${c.title}: ${reply}`;
 
   const links = [...(c.extraLinks || [])]; const seen = new Set(links.map((l) => l.url));
-  for (const h of [lead, ...hits]) { const l = link(h.chunk); if (l && l.url !== '/' && !seen.has(l.url) && h.score >= lead.score * 0.45) { seen.add(l.url); links.push(l); } if (links.length >= 3) break; }
+  for (const h of [lead, ...hits]) { if (h.chunk.seed) continue; const l = link(h.chunk); if (l && l.url !== '/' && !seen.has(l.url) && h.score >= lead.score * 0.45) { seen.add(l.url); links.push(l); } if (links.length >= 3) break; }
   return { reply, links, suggestions: [], found: true, kind: c.kind, matched: c.title };
 }
 
