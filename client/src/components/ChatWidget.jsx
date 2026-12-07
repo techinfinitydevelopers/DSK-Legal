@@ -47,7 +47,7 @@ export default function ChatWidget() {
     } catch { r = { reply: 'I can’t reach the assistant right now. Please try again, or use the Contact page.', links: [{ title: 'Contact us', url: '/contact' }], found: true }; }
     await new Promise((ok) => setTimeout(ok, Math.max(0, 500 - (Date.now() - t0)))); // a short beat so the reply does not flash in
     setBusy(false);
-    setMsgs((m) => [...m, { role: 'bot', text: r.reply, links: r.links, chips: r.found === false ? ['Our practice areas', 'Contact details'] : undefined, ask: r.found === false ? q : undefined }]);
+    setMsgs((m) => [...m, { role: 'bot', text: r.reply, links: r.links, chips: r.found === false ? ['Our practice areas', 'Contact details'] : r.suggestions?.length ? r.suggestions : undefined, ask: r.found === false ? q : undefined }]);
   };
 
   const sendLead = async (e) => {

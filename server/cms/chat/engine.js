@@ -149,7 +149,9 @@ export async function answer(message, cfg = {}) {
 
   const links = [...(c.extraLinks || [])]; const seen = new Set(links.map((l) => l.url));
   for (const h of [lead, ...hits]) { if (h.chunk.seed) continue; const l = link(h.chunk); if (l && l.url !== '/' && !seen.has(l.url) && h.score >= lead.score * 0.45) { seen.add(l.url); links.push(l); } if (links.length >= 3) break; }
-  return { reply, links, suggestions: [], found: true, kind: c.kind, matched: c.title };
+  // related questions from the curated Q&A sheet (never the question just answered)
+  const related = []; for (const h of hits) { const t = h.chunk.title; if (h.chunk.seed && h.chunk !== c && t !== c.title && !related.includes(t) && h.score >= lead.score * 0.3) related.push(t); if (related.length >= 1) break; }
+  return { reply, links, suggestions: related, found: true, kind: c.kind, matched: c.title };
 }
 
 /** For the dashboard "Test the bot" panel. */
