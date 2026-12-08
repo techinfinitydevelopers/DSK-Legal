@@ -103,7 +103,7 @@ export const home = {
     mailing: 'Receive monthly knowledge insights, legal briefings and firm updates directly to your inbox.',
     person: { name: 'Hariharan SK', role: 'Founder, Corporate & M&A Partner' },
     social: { linkedin: 'https://www.linkedin.com/company/dsk-legal/', instagram: 'https://www.instagram.com/dsklegal/' }, // the firm's own links, as published on dsklegal.com
-    promo: { image: '/img/footer-announcement.png', href: 'https://www.linkedin.com/posts/mukundraate-shreyamehta-dsklegal-share-7500094543376314368-m0ec/', alt: 'DSK Legal welcomes its new Partner, Mr. S.V. Giridhar. Read the announcement on LinkedIn.' },
+    promo: { image: '/img/footer-announcement.png', href: 'https://www.linkedin.com/posts/dsk-legal_mukundraate-shreyamehta-dsklegal-activity-7500094545775403008-KSzg', alt: 'DSK Legal welcomes its new Partner, Mr. S.V. Giridhar. Read the announcement on LinkedIn.' },
     disclaimer: 'The bodies below are the full independence not affiliated with DSK Legal; any representation made would be solely on behalf of the Consult of India regulations.',
     copyright: '© 2026 DSK Legal. All rights reserved.',
   },
