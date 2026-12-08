@@ -119,3 +119,9 @@
   .x-off:not(.on) .x-oimg-f { opacity: 0; }
   .x-off:not(.on) .x-oimg-s { opacity: 1; }
 }
+
+/* QC 26 + 14: home practice image panel is a square and the whole panel is a link */
+.v2 .x-papanel { aspect-ratio: 1 / 1; min-height: 0; }
+.v2 .x-papanel-link { cursor: pointer; }
+.v2 .x-papanel-link:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+@media (max-width: 700px) { .v2 .x-papanel { min-height: 0; } }

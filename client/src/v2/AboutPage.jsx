@@ -66,6 +66,16 @@ export default function AboutPage() {
             </Reveal>
           </div>
         </section>
+        {data.strengths?.paras?.length > 0 && (
+          <section className="x-sec x-ab-strengths" id="strengths">
+            <div className="container">
+              <Reveal className="x-ab-profile">
+                <h2>{tx('about.strengths.title', data.strengths.eyebrow || 'Our Strengths')}</h2>
+                {data.strengths.paras.map((t, i) => <p key={i} className="x-p">{rich(tx(`about.strengths.p.${i + 1}`, t))}</p>)}
+              </Reveal>
+            </div>
+          </section>
+        )}
         <CtaBand />
       </main>
       <Footer data={data.footer} awardsHref="/awards" teamHref="/people" aboutHref="/about" />

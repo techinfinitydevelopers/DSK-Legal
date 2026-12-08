@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { siteEmail } from '../seo.js';
 import { Magnetic } from './fx.jsx';
+import { rule } from '../formRules.js';
 
 /** Built-in form; the dashboard (Forms tab) can replace it, see server/cms/forms.js. */
 const DEFAULT_FORM = {
@@ -23,13 +24,14 @@ export default function ContactForm({ topic = '', prefill = true, columns = 1 })
   const [f, setF] = useState(() => Object.fromEntries(fields.map((x) => [x.id, x.id === 'message' && topic && prefill ? `I’d like to discuss: ${topic}\n\n` : ''])));
   const [sent, setSent] = useState(false);
   const [err, setErr] = useState({});
-  const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
+  const set = (k) => (e) => { const x = fields.find((y) => y.id === k); setF((s) => ({ ...s, [k]: rule(x).clean(e.target.value).slice(0, rule(x).max) })); };
   const check = () => {
     const e = {};
     for (const x of fields) {
       if (!visible(x, f)) continue;
       const val = String(f[x.id] ?? '').trim();
       if (!val) { if (x.required) e[x.id] = 'Required'; continue; }
+      if (x.type === 'text' && /name/i.test(x.id) && val.length < 2) e[x.id] = 'Enter at least 2 characters';
       if (x.type === 'email' && !EMAIL_RE.test(val)) e[x.id] = 'Enter a valid email address';
       if (x.type === 'tel' && (x.format === '10' ? !/^\d{10}$/.test(val) : !/^[+\d][\d\s()-]{4,24}$/.test(val))) e[x.id] = 'Enter a valid phone number';
       if (x.type === 'number' && (Number.isNaN(Number(val)) || (x.min != null && Number(val) < x.min) || (x.max != null && Number(val) > x.max))) e[x.id] = 'Enter a valid number';
@@ -52,7 +54,8 @@ export default function ContactForm({ topic = '', prefill = true, columns = 1 })
     setSent('mail');
   };
   const control = (x) => {
-    const c = { id: `ct-${x.id}`, value: f[x.id] ?? '', onChange: set(x.id), 'aria-invalid': !!err[x.id], placeholder: x.placeholder };
+    const r = rule(x);
+    const c = { id: `ct-${x.id}`, value: f[x.id] ?? '', onChange: set(x.id), 'aria-invalid': !!err[x.id], placeholder: x.placeholder, maxLength: r.max, inputMode: r.inputMode };
     if (x.type === 'textarea') return <textarea {...c} rows={6} />;
     if (x.type === 'select') return <select {...c}><option value="">Select…</option>{(x.options || []).map((o) => <option key={o} value={o}>{o}</option>)}</select>;
     return <input {...c} type={x.type} min={x.min} max={x.max} autoComplete={x.type === 'email' ? 'email' : x.type === 'tel' ? 'tel' : x.id === 'name' ? 'name' : undefined} />;

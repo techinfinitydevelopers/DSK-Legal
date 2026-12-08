@@ -13,6 +13,15 @@ export default function App4() {
   useEffect(() => {
     fetch('/api/home').then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true));
   }, []);
+  // Back from a practice page (see openPractice in Sections4): return to the Practice Areas section with a smooth scroll.
+  useEffect(() => {
+    if (!data) return;
+    let flag = null; try { flag = sessionStorage.getItem('dsk_home_back'); sessionStorage.removeItem('dsk_home_back'); } catch { /* */ }
+    const nav = performance.getEntriesByType?.('navigation')?.[0];
+    if (flag !== 'practice' || nav?.type !== 'back_forward') return;
+    const t = setTimeout(() => { window.scrollTo(0, 0); document.getElementById('practice')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 350);
+    return () => clearTimeout(t);
+  }, [data]);
   if (error) return <p className="state">Unable to load content. Please try again later.</p>;
   if (!data) return <Loader />;
   return (

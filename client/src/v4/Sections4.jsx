@@ -138,6 +138,12 @@ export function Profile2({ data }) {
   );
 }
 
+/** Opens a practice page and remembers the home section, so Back returns to it with a smooth scroll (see App4). */
+function openPractice(slug) {
+  try { sessionStorage.setItem('dsk_home_back', 'practice'); } catch { /* private mode */ }
+  window.location.href = `/practice/${slug || ''}`;
+}
+
 export function Practice2({ data }) {
   const [cat, setCat] = useState('All');
   // sliding pill behind the active filter: measured from the active chip, re-measured on resize/font load
@@ -194,7 +200,7 @@ export function Practice2({ data }) {
                   className={x.name === cur.name ? 'on' : ''}
                   onMouseEnter={() => setActive(x.name)}
                   onFocus={() => setActive(x.name)}
-                  onClick={() => { window.location.href = `/practice/${PRACTICE_PAGES[x.i]?.slug || ''}`; }}
+                  onClick={() => openPractice(PRACTICE_PAGES[x.i]?.slug)}
                   title={`Open ${x.name}`}
                 >
                   <span className="x-pn">{String(x.i + 1).padStart(2, '0')}</span>
@@ -204,20 +210,20 @@ export function Practice2({ data }) {
                 {x.name === cur.name && (
                   <div className="x-pa-inline">
                     <p>{x.desc}</p>
-                    <a className="x-link" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`}>Explore Practice <b>→</b></a>
+                    <a className="x-link" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`} onClick={() => { try { sessionStorage.setItem('dsk_home_back', 'practice'); } catch { /* */ } }}>Explore Practice <b>→</b></a>
                   </div>
                 )}
               </li>
             ))}
           </ul>
 
-          <Spotlight as="aside" className="x-papanel">
+          <Spotlight as="aside" className="x-papanel x-papanel-link" role="link" tabIndex={0} aria-label={`Open ${cur.name}`} onClick={(e) => { if (!e.target.closest('a')) openPractice(PRACTICE_PAGES[cur.i]?.slug); }} onKeyDown={(e) => { if (e.key === 'Enter') openPractice(PRACTICE_PAGES[cur.i]?.slug); }}>
             <div key={`bg-${cur.name}`} className="x-pabg" style={{ backgroundImage: `url(${PRACTICE_IMG[cur.i] || SLIDES[cur.i % SLIDES.length]})` }} />
             <div className="x-pashade" />
             <span key={`n-${cur.name}`} className="x-pabig">{String(cur.i + 1).padStart(2, '0')}</span>
             <div key={cur.name} className="x-pabody">
               <h3>{cur.name}</h3>
-              <Magnetic><a className="x-btn x-btn-red" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`}>Explore Practice <b>→</b></a></Magnetic>
+              <Magnetic><a className="x-btn x-btn-red" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`} onClick={() => { try { sessionStorage.setItem('dsk_home_back', 'practice'); } catch { /* */ } }}>Explore Practice <b>→</b></a></Magnetic>
             </div>
           </Spotlight>
         </div>

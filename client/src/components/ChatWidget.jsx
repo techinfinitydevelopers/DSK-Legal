@@ -1,3 +1,4 @@
+import { rule } from '../formRules.js';
 import { useEffect, useRef, useState } from 'react';
 
 /** Floating assistant on the public site. It talks to /api/chat, which answers from the site's own content (see server/cms/chat). */
@@ -86,9 +87,9 @@ export default function ChatWidget() {
             {busy && <div className="cbw-row bot"><div className="cbw-msg cbw-typing" aria-label="Typing"><i /><i /><i /></div></div>}
             {lead && (
               <form className="cbw-lead" onSubmit={sendLead} noValidate>
-                <label>Your name<input value={lead.name} onChange={(e) => setLead({ ...lead, name: e.target.value, state: '' })} autoComplete="name" /></label>
-                <label>Email<input type="email" value={lead.email} onChange={(e) => setLead({ ...lead, email: e.target.value, state: '' })} autoComplete="email" /></label>
-                <label>Message<textarea rows={3} value={lead.message} onChange={(e) => setLead({ ...lead, message: e.target.value, state: '' })} /></label>
+                <label>Your name<input value={lead.name} onChange={(e) => setLead({ ...lead, name: rule({ type: 'text', id: 'name' }).clean(e.target.value).slice(0, 60), state: '' })} maxLength={60} autoComplete="name" /></label>
+                <label>Email<input type="email" value={lead.email} onChange={(e) => setLead({ ...lead, email: rule({ type: 'email' }).clean(e.target.value).slice(0, 100), state: '' })} maxLength={100} autoComplete="email" /></label>
+                <label>Message<textarea rows={3} maxLength={2000} value={lead.message} onChange={(e) => setLead({ ...lead, message: rule({ type: 'textarea' }).clean(e.target.value), state: '' })} /></label>
                 {lead.state === 'bad' && <small className="cbw-err" role="alert">Please enter your name, a valid email and a message.</small>}
                 {lead.state === 'err' && <small className="cbw-err" role="alert">Could not send. Please try again or use the Contact page.</small>}
                 <div><button type="submit" disabled={lead.state === 'sending'}>{lead.state === 'sending' ? 'Sending…' : 'Send to our team'}</button><button type="button" className="ghost" onClick={() => setLead(null)}>Cancel</button></div>

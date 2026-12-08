@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { siteEmail } from '../seo.js';
+import { rule } from '../formRules.js';
 import PageShell, { PageHero } from './PageShell.jsx';
 import { Magnetic } from './fx.jsx';
 import { INTERN_FORM, JOB_FORM } from './applyData.js';
@@ -53,6 +54,8 @@ function validate(form, v, cv, ok) {
 
 function Field({ f, value, error, onChange, onFile, fileName }) {
   const id = `f-${f.id}`;
+  const R = rule(f);
+  const set = (v) => onChange(f.id, f.type === 'select' || f.type === 'file' ? v : R.clean(v).slice(0, R.max));
   const common = { id, name: f.id, 'aria-invalid': !!error, 'aria-describedby': error ? `${id}-e` : undefined };
   let input;
   if (f.type === 'select') {
@@ -63,7 +66,7 @@ function Field({ f, value, error, onChange, onFile, fileName }) {
       </select>
     );
   } else if (f.type === 'textarea') {
-    input = <textarea {...common} rows={4} value={value || ''} placeholder={f.placeholder} onChange={(e) => onChange(f.id, e.target.value)} />;
+    input = <textarea {...common} rows={4} maxLength={R.max} value={value || ''} placeholder={f.placeholder} onChange={(e) => set(e.target.value)} />;
   } else if (f.type === 'file') {
     input = (
       <>
@@ -72,7 +75,7 @@ function Field({ f, value, error, onChange, onFile, fileName }) {
       </>
     );
   } else {
-    input = <input {...common} type={f.type} value={value || ''} placeholder={f.placeholder} min={f.min} max={f.max} inputMode={f.type === 'tel' ? 'numeric' : undefined} autoComplete={f.type === 'email' ? 'email' : f.type === 'tel' ? 'tel' : undefined} onChange={(e) => onChange(f.id, e.target.value)} />;
+    input = <input {...common} type={f.type} value={value || ''} placeholder={f.placeholder} min={f.min} max={f.max} maxLength={R.max} inputMode={R.inputMode} autoComplete={f.type === 'email' ? 'email' : f.type === 'tel' ? 'tel' : undefined} onChange={(e) => set(e.target.value)} />;
   }
   return (
     <div className={`x-af-field${f.type === 'textarea' || f.type === 'file' || (f.label || '').length > 60 || (f.placeholder || '').length > 45 ? ' wide' : ''}${error ? ' bad' : ''}`}>
