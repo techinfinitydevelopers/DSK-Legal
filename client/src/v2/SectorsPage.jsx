@@ -2,17 +2,18 @@ import { tx } from '../seo.js';
 import PageShell, { PageHero } from './PageShell.jsx';
 import { CtaBand } from './Sections2.jsx';
 import { Reveal } from '../hooks.jsx';
+import { slugify } from './sectorSlug.js';
 
 /** /sectors — intro copy from dsklegal.com/sectors-and-industries; the sector list comes from the menu data (/api/home). */
 export default function SectorsPage() {
   return (
     <PageShell title="Sectors & Industries">
-      {() => <Sectors />}
+      {(data) => <Sectors list={data.menu?.sectors || []} />}
     </PageShell>
   );
 }
 
-function Sectors() {
+function Sectors({ list }) {
   return (
     <>
       <PageHero
@@ -26,6 +27,11 @@ function Sectors() {
             <p className="x-kicker">{tx('sectors.page.kicker', 'Service sectors and industries')}</p>
             <p className="x-pg-lead">{tx('sectors.page.intro', `At DSK Legal, we leverage our extensive expertise across a diverse range of sectors and industries to provide tailored legal solutions. Our dedicated team of legal professionals understands the unique challenges faced by businesses in these fields and is committed to delivering comprehensive support to help our clients achieve their objectives while mitigating risks.`)}</p>
           </Reveal>
+          {list.length > 0 && (
+            <ul className="x-sc-grid">
+              {list.map((s, k) => <li key={s}><a href={`/sectors/${slugify(s)}`}><span>{String(k + 1).padStart(2, '0')}</span>{s}<b>→</b></a></li>)}
+            </ul>
+          )}
         </div>
       </section>
       <section className="x-sec x-sc-form">

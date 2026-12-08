@@ -1114,3 +1114,10 @@
 .x-ct-form.two { grid-template-columns: 1fr 1fr; gap: 22px 26px; align-items: start; }
 .x-ct-form.two > label.full, .x-ct-form.two > .x-btn, .x-ct-form.two > p, .x-ct-form.two > div { grid-column: 1 / -1; }
 @media (max-width: 700px) { .x-ct-form.two { grid-template-columns: 1fr; } .x-of-form .x-ct-form { padding: 22px 18px; } }
+
+/* People photos: square instead of round */
+.x-pp-av { border-radius: 10px; }
+.x-pp-list.grid .x-pp-main { flex-direction: column; align-items: stretch; padding: 0 0 16px; }
+.x-pp-list.grid .x-pp-av { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 0; font-size: 44px; }
+.x-pp-list.grid .x-pp-txt { padding: 0 22px; }
+.x-pp-list.list .x-pp-av { border-radius: 8px; }

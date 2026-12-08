@@ -51,7 +51,7 @@ export default function KnowledgePage() {
                 </div>
                 <label className="x-kc-search">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
-                  <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${tab.toLowerCase()}`} aria-label="Search knowledge centre" />
+                  <input type="search" maxLength={100} value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${tab.toLowerCase()}`} aria-label="Search knowledge centre" />
                 </label>
               </div>
               {q && <p className="x-kc-count">{posts.length} result{posts.length === 1 ? '' : 's'} in {tab}</p>}

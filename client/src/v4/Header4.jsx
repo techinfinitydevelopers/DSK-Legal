@@ -158,7 +158,7 @@ export default function Header4({ data }) {
       <div className={`dl-panel dl-search${drop === 'search' ? ' open' : ''}`} aria-hidden={drop !== 'search'}>
         <form className="dl-search-in" role="search" onSubmit={(e) => { e.preventDefault(); window.location.href = hits[0] ? hits[0][2] : '/practice'; closeAll(); }}>
           <IconSearch />
-          <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search practice areas and sectors" aria-label="Search" />
+          <input ref={searchRef} maxLength={100} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search practice areas and sectors" aria-label="Search" />
           {q && <button type="button" className="dl-clear" onClick={() => setQ('')}>Clear</button>}
         </form>
         {hits.length > 0 && (

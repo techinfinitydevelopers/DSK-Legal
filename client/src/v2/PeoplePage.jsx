@@ -101,7 +101,7 @@ function Directory() {
           <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'People', as: 'em' }]} />
           <p>{PEOPLE.length} partners, counsel and firm leaders across our offices in India and the UAE. Search by name, practice, sector or office.</p>
           <form className="x-pp-search" role="search" onSubmit={(e) => e.preventDefault()}>
-            <input value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
+            <input maxLength={100} value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
             {f.q && <button type="button" className="x-pp-x" onClick={() => set('q', '')} aria-label="Clear search">×</button>}
             <span aria-hidden="true">⌕</span>
           </form>
