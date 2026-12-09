@@ -3048,6 +3048,7 @@ export const PEOPLE = [
   "level": "Resident Partner",
   "office": "Dubai",
   "phone": "+91-22-6658-8000",
+  "phone2": "+971(50) 4504026",
   "email": "vinodh.kumar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/vinodhnair/?originalSubdomain=ae",
   "photo": "/img/team/vinodh-kumar.jpg",

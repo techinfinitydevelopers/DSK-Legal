@@ -180,6 +180,7 @@ function Card({ p }) {
       </a>
       <div className="x-pp-act">
         {p.phone && <a href={tel(p.phone)}><IconPhone /> {p.phone}</a>}
+        {p.phone2 && <a href={tel(p.phone2)}><IconPhone /> {p.phone2}</a>}
         {p.email && <a href={`mailto:${p.email}`}><IconMail /> Email</a>}
       </div>
     </li>
@@ -233,6 +234,7 @@ function Profile({ p }) {
             <p className="x-pf-role">{p.level} · DSK Legal, {p.office}</p>
             <div className="x-pf-act">
               {p.phone && <a href={tel(p.phone)}><IconPhone /> {p.phone}</a>}
+        {p.phone2 && <a href={tel(p.phone2)}><IconPhone /> {p.phone2}</a>}
               {p.email && <a href={`mailto:${p.email}`}><IconMail /> {p.email}</a>}
               {p.linkedin && <a href={p.linkedin} target="_blank" rel="noopener noreferrer"><IconIn /> LinkedIn</a>}
               <button onClick={vcard}><IconCard /> vCard</button>
