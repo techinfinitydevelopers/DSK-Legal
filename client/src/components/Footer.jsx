@@ -47,8 +47,8 @@ export default function Footer({ data, awardsHref = '/awards', teamHref = '/peop
           <h4>{data.linksTitle || 'The Firm'}</h4>
           <ul className="plain">
             {data.links
-              ? data.links.filter((l) => l.href !== '/people' && l.label !== 'Our Team').map((l) => <li key={l.label + l.href}><a href={l.href}>{l.label}</a></li>)
-              : (aboutHref ? data.firm.flatMap((f) => (f === 'Home' ? [f, 'About Us'] : [f])) : data.firm).filter((f) => f !== 'Our Team').map((f) => (
+              ? data.links.map((l) => <li key={l.label + l.href}><a href={l.href}>{l.label}</a></li>)
+              : (aboutHref ? data.firm.flatMap((f) => (f === 'Home' ? [f, 'About Us'] : [f])) : data.firm).map((f) => (
                 <li key={f}><a href={f === 'Awards & Recognition' ? awardsHref : f === 'Our Team' ? teamHref : f === 'About Us' ? aboutHref : f === 'Home' ? '/' : f === 'Careers' ? '/careers' : f === 'FAQs' ? '/faq' : /^Contact/.test(f) ? '/contact' : '#'}>{f}</a></li>
               ))}
           </ul>
