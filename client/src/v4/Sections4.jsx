@@ -54,7 +54,7 @@ export function Hero2({ data }) {
           <p className="x-lead x-fade" style={{ animationDelay: '900ms' }}>{data.body}</p>
           <div className="x-cta x-fade" style={{ animationDelay: '1050ms' }}>
             <Magnetic><a className="x-btn x-btn-red" href="#practice">Explore Practice Areas <b>→</b></a></Magnetic>
-            <Magnetic><a className="x-btn x-btn-line" href="#offices">Find Us Here</a></Magnetic>
+            <Magnetic><a className="x-btn x-btn-line" href="#offices">Office</a></Magnetic>
           </div>
         </div>
 
