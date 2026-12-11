@@ -10,8 +10,7 @@ import { PRACTICE_PAGES } from '../v2/practiceData.js';
 /** Photos for the first practice areas in the home list (1200px wide, ~1.1:1 like the panel); the others use the slider photos. */
 const PRACTICE_IMG = ['/img/practice-1.jpg', '/img/practice-2.jpg', '/img/practice-3.jpg'];
 export const SLIDES = [
-  '/img/hero-1.jpg', '/img/hero-2.jpg', '/img/hero-3.jpg', '/img/banner4.webp', '/img/banner5.jpg', // first three: client photos (HERO BANNER 03, 02, 01), 2560px wide
-  '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',
+  '/img/hero-office-1.webp', '/img/hero-office-2.webp', '/img/hero-office-3.webp', '/img/hero-office-4.webp', '/img/hero-office-5.webp', '/img/hero-office-6.webp', '/img/hero-office-7.webp', '/img/hero-office-8.webp', '/img/hero-office-9.webp', '/img/hero-office-10.webp', // office photos, 1920x700
 ];
 const DWELL = 6500;
 const CITIES = ['Mumbai', 'New Delhi', 'Bengaluru', 'Pune', 'Chennai', 'Dubai'];

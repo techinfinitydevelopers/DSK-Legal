@@ -437,3 +437,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-11
 - Careers "Open positions" now a table matching dsklegal.com/our-career (S.No, Designation, Practice Area, PQE, Location, Job ID, Apply). Seed in client/src/v2/jobsData.js (8 live jobs); used when the CMS has none loaded (window.__JOBS undefined) and to seed the admin jobs collection. New job field `practice` (routes.js, mount.js, admin Editors). Apply link preselects job on /careers/apply. Verified on a temp server (port 5077, temp CMS dir).
+
+## Build log — 2026-12-11 (hero)
+- Home hero slider (v4/Sections4.jsx SLIDES) replaced with 10 office photos (client/public/img/hero-office-1..10.webp, 1920x700); removed hero-1..3.jpg. Slider thumbnails and practice-panel backgrounds follow SLIDES. Legacy /v2 home (Sections2.jsx) still uses banner*.jpg. Verified slide URLs in DOM on temp server.
