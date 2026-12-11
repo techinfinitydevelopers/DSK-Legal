@@ -434,3 +434,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-08
 - /sectors now lists all sectors (grid → /sectors/:slug) from data.menu.sectors; People photos square (grid: full-width 1:1, list: rounded square); search inputs (knowledge, people, header) maxLength 100. Forms/strengths/Knowledge link already shipped in 2a3e977.
+
+## Build log — 2026-12-11
+- Careers "Open positions" now a table matching dsklegal.com/our-career (S.No, Designation, Practice Area, PQE, Location, Job ID, Apply). Seed in client/src/v2/jobsData.js (8 live jobs); used when the CMS has none loaded (window.__JOBS undefined) and to seed the admin jobs collection. New job field `practice` (routes.js, mount.js, admin Editors). Apply link preselects job on /careers/apply. Verified on a temp server (port 5077, temp CMS dir).

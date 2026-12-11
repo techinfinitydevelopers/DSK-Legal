@@ -236,7 +236,7 @@ export function CustomEditor({ slug, toast, nav, has }) {
 
 const JOB_TYPES = ['Full-time', 'Part-time', 'Contract', 'Internship'];
 export function JobEditor({ slug, toast, nav }) {
-  const { item, setItem, isNew, err } = useItem('jobs', slug, { title: '', jobId: '', department: 'Legal', office: OFFICES[0], type: 'Full-time', experience: '', summary: '', responsibilities: [], requirements: [], closingDate: '', published: true });
+  const { item, setItem, isNew, err } = useItem('jobs', slug, { title: '', jobId: '', practice: '', department: 'Legal', office: OFFICES[0], type: 'Full-time', experience: '', summary: '', responsibilities: [], requirements: [], closingDate: '', published: true });
   const { saving, save, del } = useSave({ coll: 'jobs', item, isNew, slug, toast, nav });
   if (err) return <p className="cm-err">{err}</p>;
   if (!item) return <p>Loading…</p>;
@@ -257,7 +257,8 @@ export function JobEditor({ slug, toast, nav }) {
             <Field label="Department"><Select v={item.department} set={set('department')} options={['Legal', 'Support Function']} /></Field>
             <Field label="Office"><Select v={item.office} set={set('office')} options={OFFICES} /></Field>
             <Field label="Employment type"><Select v={item.type} set={set('type')} options={JOB_TYPES} /></Field>
-            <Field label="Experience"><Input v={item.experience} set={set('experience')} placeholder="3–5 years" /></Field>
+            <Field label="Practice area / vertical"><Input v={item.practice} set={set('practice')} placeholder="Dispute Resolution" /></Field>
+            <Field label="Experience (PQE)"><Input v={item.experience} set={set('experience')} placeholder="3–5 years" /></Field>
             <Field label="Job ID" hint="Prefilled on the application form. Optional."><Input v={item.jobId} set={set('jobId')} placeholder="DSK-2026-014" /></Field>
             <Field label="Closing date" hint="Opening is hidden from the site after this date (YYYY-MM-DD). Optional."><Input v={item.closingDate} set={set('closingDate')} type="date" /></Field></section>
         </aside>

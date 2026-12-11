@@ -31,6 +31,7 @@ async function defaults(name) {
   const load = (f) => import(pathToFileURL(path.join(SRC, f)).href);
   try {
     if (name === 'people') return (await load('peopleData.js')).PEOPLE;
+    if (name === 'jobs') return (await load('jobsData.js')).JOBS;
     if (name === 'practice') return (await load('practiceData.js')).PRACTICE_PAGES;
     if (name === 'posts') {
       const [{ KNOWLEDGE }, { ARTICLES }] = await Promise.all([load('knowledgeData.js'), load('articleData.js')]);

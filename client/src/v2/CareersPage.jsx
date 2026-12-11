@@ -4,6 +4,7 @@ import { CtaBand } from './Sections2.jsx';
 import { Reveal } from '../hooks.jsx';
 import { Spotlight } from './fx.jsx';
 import { Typewriter } from './Typewriter.jsx';
+import { JOBS } from './jobsData.js';
 
 /** /careers — culture copy from dsklegal.com/our-career; application forms live at /careers/internship and /careers/apply. */
 const VALUES = [
@@ -21,33 +22,37 @@ const ROUTES = [
 ];
 
 function Openings() {
-  const jobs = window.__JOBS || [];
+  const jobs = window.__JOBS ?? JOBS;
   if (!jobs.length) return null;
   return (
     <section className="x-sec x-cr-open" id="openings">
       <div className="container">
         <Reveal className="x-head">
-          <p className="x-kicker">Current openings</p>
+          <p className="x-kicker">{tx('careers.open.kicker', 'Current openings')}</p>
           <Typewriter parts={[{ text: 'Open' }, { text: 'positions', as: 'em' }]} />
         </Reveal>
-        <div className="x-jobs">
-          {jobs.map((j, i) => (
-            <Reveal key={j.slug} delay={(i % 2) * 100}>
-              <details className="x-job">
-                <summary>
-                  <span className="x-job-main"><b>{j.title}</b><em>{[j.department, j.office, j.type, j.experience].filter(Boolean).join(' · ')}</em></span>
-                  <span className="x-job-plus" aria-hidden="true">+</span>
-                </summary>
-                <div className="x-job-body">
-                  {j.summary && <p>{j.summary}</p>}
-                  {j.responsibilities?.length > 0 && <><h4>Responsibilities</h4><ul>{j.responsibilities.map((x, k) => <li key={k}>{x}</li>)}</ul></>}
-                  {j.requirements?.length > 0 && <><h4>Requirements</h4><ul>{j.requirements.map((x, k) => <li key={k}>{x}</li>)}</ul></>}
-                  <a className="x-link" href={`/careers/apply?job=${encodeURIComponent(j.jobId || j.title)}`}>Apply for this role <b>→</b></a>
-                </div>
-              </details>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal>
+          <div className="x-jt-wrap">
+            <table className="x-jt">
+              <thead>
+                <tr><th>S. No.</th><th>Designation</th><th>Practice Area / Management Vertical</th><th>PQE (in years)</th><th>Location</th><th>Job ID</th><th><span className="sr-only">Apply</span></th></tr>
+              </thead>
+              <tbody>
+                {jobs.map((j, i) => (
+                  <tr key={j.slug}>
+                    <td data-label="S. No.">{i + 1}</td>
+                    <td data-label="Designation">{j.title}</td>
+                    <td data-label="Practice Area">{j.practice || j.department}</td>
+                    <td data-label="PQE (in years)">{j.experience}</td>
+                    <td data-label="Location">{j.office}</td>
+                    <td data-label="Job ID">{j.jobId}</td>
+                    <td><a className="x-link" href={`/careers/apply?job=${encodeURIComponent(j.jobId || j.title)}`}>Apply <b>→</b></a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

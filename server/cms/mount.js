@@ -38,7 +38,7 @@ export async function mountCms(app, dist) {
       knowledge: live.map((p) => ({ title: p.title, href: `https://dsklegal.com/${p.slug}/`, date: p.date, excerpt: p.excerpt, type: p.type, authors: p.authors, summary: p.summary })),
       articles: live.map((p) => ({ slug: p.slug, title: p.title, pdf: p.pdf, blocks: p.blocks })),
       custom: custom.filter((c) => c.published !== false).map((c) => ({ slug: c.slug, title: c.title, lede: c.lede, blocks: c.blocks })),
-      jobs: jobs.filter((j) => j.published !== false && !(j.closingDate && j.closingDate < new Date().toISOString().slice(0, 10))).map(({ slug, title, jobId, department, office, type, experience, summary, responsibilities, requirements, postedOn, closingDate }) => ({ slug, title, jobId, department, office, type, experience, summary, responsibilities, requirements, postedOn, closingDate })),
+      jobs: jobs.filter((j) => j.published !== false && !(j.closingDate && j.closingDate < new Date().toISOString().slice(0, 10))).map(({ slug, title, jobId, practice, department, office, type, experience, summary, responsibilities, requirements, postedOn, closingDate }) => ({ slug, title, jobId, practice, department, office, type, experience, summary, responsibilities, requirements, postedOn, closingDate })),
       menu: savedMenu(), footerMenus: footerMenus(), texts: clientTexts(), forms: savedForms(), faqs: publicFaqs(), mediaAlt: altMap(),
       site: { contactEmail: st.contactEmail, phone: st.phone, siteName: st.siteName }, seo: page,
     });

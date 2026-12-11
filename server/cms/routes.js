@@ -67,7 +67,7 @@ const clean = {
   jobs(b, old = {}) {
     const title = str(b.title, 200); if (!title) throw new Error('Job title is required');
     return {
-      ...old, slug: old.slug || (['new', 'applications'].includes(slugify(title)) ? `${slugify(title)}-job` : slugify(title)), title, jobId: str(b.jobId, 40), department: ['Legal', 'Support Function'].includes(b.department) ? b.department : 'Legal',
+      ...old, slug: old.slug || (['new', 'applications'].includes(slugify(title)) ? `${slugify(title)}-job` : slugify(title)), title, jobId: str(b.jobId, 40), practice: str(b.practice, 160), department: ['Legal', 'Support Function'].includes(b.department) ? b.department : 'Legal',
       office: str(b.office, 60), type: ['Full-time', 'Part-time', 'Contract', 'Internship'].includes(b.type) ? b.type : 'Full-time', experience: str(b.experience, 80),
       summary: str(b.summary, 1200), responsibilities: list(b.responsibilities, 40), requirements: list(b.requirements, 40),
       postedOn: str(b.postedOn, 40) || old.postedOn || new Date().toISOString().slice(0, 10), closingDate: str(b.closingDate, 40), published: b.published !== false,

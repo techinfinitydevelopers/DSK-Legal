@@ -1121,3 +1121,24 @@
 .x-pp-list.grid .x-pp-av { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 0; font-size: 44px; }
 .x-pp-list.grid .x-pp-txt { padding: 0 22px; }
 .x-pp-list.list .x-pp-av { border-radius: 8px; }
+
+/* careers: open positions table (as on dsklegal.com/our-career) */
+.x-jt-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.x-jt { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 760px; }
+.x-jt th { text-align: left; padding: 16px 18px; background: var(--ink); color: #fff; font: 600 12px var(--sans); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.x-jt td { padding: 16px 18px; border-top: 1px solid var(--line); color: #333; vertical-align: top; }
+.x-jt tbody tr { transition: background .25s; }
+.x-jt tbody tr:hover { background: #fdf3f3; }
+.x-jt td:first-child { color: #888; width: 64px; }
+.x-jt td:last-child { white-space: nowrap; }
+@media (max-width: 760px) {
+  .x-jt { min-width: 0; }
+  .x-jt thead { position: absolute; left: -9999px; }
+  .x-jt tr, .x-jt td { display: block; }
+  .x-jt tr { padding: 14px 16px; border-top: 1px solid var(--line); }
+  .x-jt tr:first-child { border-top: 0; }
+  .x-jt td { border: 0; padding: 3px 0; width: auto !important; }
+  .x-jt td[data-label]::before { content: attr(data-label) ": "; color: #888; font-size: 12px; letter-spacing: .04em; }
+  .x-jt td:first-child { display: none; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

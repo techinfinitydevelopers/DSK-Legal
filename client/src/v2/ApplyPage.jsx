@@ -1,3 +1,4 @@
+import { JOBS } from './jobsData.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { siteEmail } from '../seo.js';
 import { rule } from '../formRules.js';
@@ -99,7 +100,7 @@ const splitTitle = (t) => { const m = t.match(/^(.*?)\s*\(optional\)$/i); return
 
 /** With open positions published in the CMS, the free-text "Job ID" field becomes a dropdown of them. */
 function withJobs(form) {
-  const jobs = window.__JOBS || [];
+  const jobs = window.__JOBS ?? JOBS;
   if (!jobs.length) return form;
   const opts = jobs.map((j) => ({ label: j.jobId ? `${j.title} (${j.jobId})` : j.title, j }));
   return { ...form, sections: form.sections.map((s) => ({ ...s, fields: s.fields.map((f) => (isJobs(f)
