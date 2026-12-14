@@ -446,3 +446,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-14 (profile image)
 - Home "A full service law firm with solution oriented…" (Profile2, v4/Sections4.jsx) image replaced with client/public/img/profile-solution.jpg (1200x1200, from supplied 20.jpg); old profile-team.jpg removed. Assumed "solution oriented" = this section (headline accent); not browser-verified.
+
+## Build log — 2026-12-14 (home practice images from dsk-legal-india folder)
+- Home practice panel photos now from C:\Users\kunal\Desktop\dsk-legal-india (11 jpegs by name): banking-finance→Banking, competition→Competition, pe→Corporate & Securities, dispute-resolution, ip, international-trade, labour, media, energy-infrastructure→Projects/Energy/Infra, projects→Real Estate, tech→Technology. No photo yet: Crisis Management, Private Clients, White Collar Crime (PRACTICE_IMG null → slider photo fallback). energy-infrastructure source is 576px (soft). Home panel only; practice-page banners untouched. Previous practice-photo commits were reverted before this.
