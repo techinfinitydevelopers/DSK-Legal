@@ -125,3 +125,7 @@
 .v2 .x-papanel-link { cursor: pointer; }
 .v2 .x-papanel-link:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 @media (max-width: 700px) { .v2 .x-papanel { min-height: 0; } }
+
+/* home practice panel: show the photo at full strength; only the bottom fades to dark for the title + button */
+.v2 .x-pabg { opacity: 1; background-size: cover; background-position: center; }
+.v2 .x-pashade { background: linear-gradient(180deg, rgba(10,10,10,0) 40%, rgba(10,10,10,.82) 100%); }
