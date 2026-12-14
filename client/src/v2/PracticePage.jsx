@@ -114,8 +114,8 @@ function Body({ items }) {
   return out;
 }
 
-/** Banner photo per practice area (list order). */
-const BANNER = Array.from({ length: 14 }, (_, i) => `/img/practice-banner-${i + 1}.jpg`);
+/** Banner photos for the first practice areas (Banking, Competition, Corporate); the rest keep the plain dark hero. */
+const BANNER = ['/img/practice-banner-1.jpg', '/img/practice-banner-2.jpg', '/img/practice-banner-3.jpg'];
 
 function Detail({ p, i }) {
   const prev = PRACTICE_PAGES[(i + PRACTICE_PAGES.length - 1) % PRACTICE_PAGES.length];
