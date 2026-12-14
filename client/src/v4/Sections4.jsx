@@ -123,7 +123,7 @@ export function Profile2({ data }) {
     <section className="x-sec x-profile">
       <div className="container x-profile-in">
         <Reveal className="x-pimg">
-          <img src="/img/profile-team.jpg" alt="Two DSK Legal colleagues working on laptops at a table in a meeting room" width="1200" height="1200" loading="lazy" />
+          <img src="/img/profile-solution.jpg" alt="Two professionals reviewing and signing a legal document beside a statue of Lady Justice and a gavel" width="1200" height="1200" loading="lazy" />
           <span className="x-badge"><b>2001</b> Est.</span>
         </Reveal>
         <Reveal delay={150}>

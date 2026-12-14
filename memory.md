@@ -443,3 +443,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-14
 - Our Offices section: office-1..6.jpg replaced with 6 new reception photos (1400px) + regenerated -s strip crops (220x1002, "DSK" lettering aligned) in client/public/img. Order = Mumbai, New Delhi, Bengaluru, Pune, Chennai, Dubai (source images 14..19 in the order supplied). Abu Dhabi (office-7) still the old photo — only 6 images supplied for 7 offices. Verified on temp server (needs `vite build` first: server serves client/dist).
+
+## Build log — 2026-12-14 (profile image)
+- Home "A full service law firm with solution oriented…" (Profile2, v4/Sections4.jsx) image replaced with client/public/img/profile-solution.jpg (1200x1200, from supplied 20.jpg); old profile-team.jpg removed. Assumed "solution oriented" = this section (headline accent); not browser-verified.
