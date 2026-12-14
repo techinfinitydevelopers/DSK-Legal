@@ -440,3 +440,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-11 (hero)
 - Home hero slider (v4/Sections4.jsx SLIDES) replaced with 10 office photos (client/public/img/hero-office-1..10.webp, 1920x700); removed hero-1..3.jpg. Slider thumbnails and practice-panel backgrounds follow SLIDES. Legacy /v2 home (Sections2.jsx) still uses banner*.jpg. Verified slide URLs in DOM on temp server.
+
+## Build log — 2026-12-14
+- Our Offices section: office-1..6.jpg replaced with 6 new reception photos (1400px) + regenerated -s strip crops (220x1002, "DSK" lettering aligned) in client/public/img. Order = Mumbai, New Delhi, Bengaluru, Pune, Chennai, Dubai (source images 14..19 in the order supplied). Abu Dhabi (office-7) still the old photo — only 6 images supplied for 7 offices. Verified on temp server (needs `vite build` first: server serves client/dist).
