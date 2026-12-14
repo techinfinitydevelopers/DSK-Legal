@@ -12,7 +12,7 @@ const enc = (t) => { const iv = crypto.randomBytes(12); const c = crypto.createC
 const dec = (t) => { try { const [iv, tag, d] = t.split('.').map((x) => Buffer.from(x, 'base64')); const c = crypto.createDecipheriv('aes-256-gcm', key(), iv); c.setAuthTag(tag); return Buffer.concat([c.update(d), c.final()]).toString('utf8'); } catch { return ''; } };
 
 const load = () => ({ ...DEFAULT, ...readJson('mail', {}) });
-export function publicMail() { const { pass, ...c } = load(); return { ...c, hasPassword: !!pass }; }
+export function publicMail() { const { pass, ...c } = load(); return { ...c, hasPassword: !!pass, graph: graphOn() }; }
 export function saveMail(b = {}) {
   const cur = load();
   const user = String(b.user ?? '').trim().slice(0, 160);
@@ -32,15 +32,47 @@ export function saveMail(b = {}) {
   return publicMail();
 }
 
+// Microsoft Graph sender (HTTPS, port 443) — used when GRAPH_TENANT_ID / GRAPH_CLIENT_ID / GRAPH_CLIENT_SECRET are set.
+// Needed on hosts that block outbound SMTP (e.g. Railway Hobby). Azure app needs the Microsoft Graph "Mail.Send" APPLICATION permission (admin consent).
+const graphOn = () => !!(process.env.GRAPH_TENANT_ID && process.env.GRAPH_CLIENT_ID && process.env.GRAPH_CLIENT_SECRET);
+let tok = { v: '', exp: 0 };
+async function graphToken() {
+  if (tok.v && Date.now() < tok.exp - 60e3) return tok.v;
+  const r = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(process.env.GRAPH_TENANT_ID)}/oauth2/v2.0/token`, {
+    method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, signal: AbortSignal.timeout(15000),
+    body: new URLSearchParams({ client_id: process.env.GRAPH_CLIENT_ID, client_secret: process.env.GRAPH_CLIENT_SECRET, scope: 'https://graph.microsoft.com/.default', grant_type: 'client_credentials' }),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.access_token) throw new Error(`Microsoft sign-in failed: ${String(j.error_description || j.error || r.status).split('\n')[0].slice(0, 160)}`);
+  tok = { v: j.access_token, exp: Date.now() + (j.expires_in || 3000) * 1000 };
+  return tok.v;
+}
+const graphTransport = (sender) => nodemailer.createTransport({
+  name: 'graph', version: '1',
+  send(mail, done) {
+    mail.message.build(async (err, buf) => {
+      if (err) return done(err);
+      try {
+        const r = await fetch(`https://graph.microsoft.com/v1.0/users/${encodeURIComponent(sender)}/sendMail`, {
+          method: 'POST', headers: { Authorization: `Bearer ${await graphToken()}`, 'Content-Type': 'text/plain' }, body: buf.toString('base64'), signal: AbortSignal.timeout(60000),
+        });
+        if (r.status === 202) return done(null, { messageId: '', accepted: [], rejected: [] });
+        const j = await r.json().catch(() => ({}));
+        done(new Error(`Microsoft Graph ${r.status}: ${String(j.error?.message || j.error?.code || 'send failed').slice(0, 160)}`));
+      } catch (e) { done(e); }
+    });
+  },
+});
 function transport(c) {
+  if (graphOn()) return graphTransport(c.from || c.user);
   return nodemailer.createTransport({ host: c.host, port: c.port, secure: c.port === 465, requireTLS: c.port !== 465, auth: { user: c.user, pass: dec(c.pass) }, connectionTimeout: 12000, greetingTimeout: 12000, socketTimeout: 20000 });
 }
-const ready = (c) => c.enabled && c.host && c.user && c.pass;
+const ready = (c) => c.enabled && (graphOn() ? c.user || c.from : c.host && c.user && c.pass);
 const fromOf = (c) => ({ name: c.fromName, address: c.from || c.user });
 
 export async function sendTest(to) {
   const c = load();
-  if (!c.host || !c.user || !c.pass) throw new Error('Save the mailbox and password first.');
+  if (graphOn() ? !(c.user || c.from) : !c.host || !c.user || !c.pass) throw new Error(graphOn() ? 'Save the mailbox first.' : 'Save the mailbox and password first.');
   if (!EMAIL.test(to)) throw new Error('Enter a valid recipient address.');
   await transport(c).sendMail({ from: fromOf(c), to, subject: 'DSK Legal website — test email', text: 'This is a test message from the DSK Legal admin dashboard. If you can read it, outgoing email is configured correctly.' });
 }
