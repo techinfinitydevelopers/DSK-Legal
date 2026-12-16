@@ -11,7 +11,7 @@ import { publicMail, saveMail, sendTest } from './mail.js';
 import { recordUpload, dropMeta, details as mediaDetails, saveMeta } from './media.js';
 import { buildZip, createBackup, listBackups, backupPath, restoreZip } from './backup.js';
 import { requireAuth, capsOf, ROLES, login, logout, listUsers, addUser, removeUser, setPassword, updateUser, verifyPassword, users } from './auth.js';
-import { FORMS, FORM_IDS, TYPE_LABEL, getForm, isCustom, defaultForm, saveForm, resetForm } from './forms.js';
+import { FORMS, FORM_IDS, TYPE_LABEL, answerKey, getForm, isCustom, defaultForm, saveForm, resetForm } from './forms.js';
 import { getFaqs, saveFaqs } from './faqs.js';
 import { getConfig as chatGet, saveConfig as chatSave, defaultConfig as chatDefault, getEntries as kbGet, saveEntries as kbSave, kbStats, debug as chatDebug, unanswered as chatUnanswered, clearUnanswered, summary as chatSummary, invalidate as kbInvalidate } from './chat/chat.js';
 
@@ -217,6 +217,38 @@ export default function cmsRouter(peopleLookup) {
     const rows = submissions().filter((s) => s.type === 'subscribe');
     res.setHeader('Content-Type', 'text/csv'); res.setHeader('Content-Disposition', 'attachment; filename="subscribers.csv"');
     res.send('email,subscribed_at\n' + rows.map((s) => `${String(s.data.email).replace(/^[=+\-@]/, "'$&")},${s.at}`).join('\n'));
+  });
+
+  // Spreadsheet export of the three forms: one column per form question (in form order), one row per submission. Opens cleanly in Excel.
+  const csvCell = (v) => { let s = String(v ?? '').replace(/\r?\n/g, ' ').trim(); if (/^[=+\-@\t]/.test(s)) s = `'${s}`; return `"${s.replace(/"/g, '""')}"`; };
+  const ist = (iso) => { const d = new Date(new Date(iso).getTime() + 330 * 60000); return d.toISOString().slice(0, 16).replace('T', ' '); };
+  const EXPORTS = { contact: ['contact'], job: ['job'], internship: ['internship'], applications: ['job', 'internship'] };
+  r.get('/export/:kind.csv', requireAuth('inbox'), (req, res) => {
+    const types = EXPORTS[req.params.kind];
+    if (!types) return res.status(404).json({ error: 'Unknown export' });
+    const rows = submissions().filter((s) => types.includes(s.type)).sort((a, b) => a.at.localeCompare(b.at));
+    // columns: the form's questions in order, then any extra answers found in older entries (e.g. fields since edited)
+    const cols = []; const add = (k) => { if (k && !cols.includes(k)) cols.push(k); };
+    for (const t of types) { const form = getForm(t); for (const s of form.sections) for (const f of s.fields) if (f.type !== 'file') add(t === 'contact' ? f.label : answerKey(form, s, f)); }
+    const idLabel = (t) => { const m = {}; for (const s of getForm(t).sections) for (const f of s.fields) m[f.id] = f.label; return m; };
+    const norm = (s) => { // contact entries are stored by field id; show them under the question label
+      if (s.type !== 'contact') { const { name, ...rest } = s.data || {}; return rest; } // "name" duplicates the first answer
+      const m = idLabel('contact'); const o = {};
+      for (const [k, v] of Object.entries(s.data || {})) o[m[k] || (k === 'topic' ? 'Topic' : k)] = v;
+      return o;
+    };
+    const data = rows.map(norm);
+    for (const d of data) for (const k of Object.keys(d)) add(k);
+    const multi = types.length > 1;
+    const head = ['S.No', 'Submitted on (IST)', ...(multi ? ['Applied for'] : []), ...cols, ...(types[0] !== 'contact' ? ['CV file', 'CV attached'] : []), 'Status'];
+    const lines = [head.map(csvCell).join(',')];
+    rows.forEach((s, i) => {
+      const d = data[i];
+      lines.push([i + 1, ist(s.at), ...(multi ? [s.type === 'job' ? 'Job' : 'Internship'] : []), ...cols.map((c) => d[c] ?? ''), ...(types[0] !== 'contact' ? [s.cvName || '', s.cv ? 'Yes' : 'No'] : []), s.read ? 'Read' : 'New'].map(csvCell).join(','));
+    });
+    const stamp = new Date().toISOString().slice(0, 10);
+    res.setHeader('Content-Type', 'text/csv; charset=utf-8'); res.setHeader('Content-Disposition', `attachment; filename="dsk-${req.params.kind}-${stamp}.csv"`);
+    res.send('﻿' + lines.join('\r\n') + '\r\n');
   });
 
   // ---- users + own password ----

@@ -219,7 +219,9 @@ function Inbox({ api, toast, mode = 'inbox' }) {
   const del = async (r) => { if (!window.confirm('Delete this entry' + (r.cv ? ' and its CV' : '') + '? This cannot be undone.')) return; await api('DELETE', `/submissions/${r.id}`).catch((e) => toast(e.message, 'err')); load(); };
   return (
     <>
-      <div className="cm-head"><h1>{apps ? 'Applications' : 'Inbox'}</h1>{apps && <a className="cm-btn ghost" href="#/jobs">← All Jobs</a>}{tab === 'subscribe' && <a className="cm-btn" href="/api/admin/export/subscribers.csv"><Icon n="dl" /> Export CSV</a>}</div>
+      <div className="cm-head"><h1>{apps ? 'Applications' : 'Inbox'}</h1>{apps && <a className="cm-btn ghost" href="#/jobs">← All Jobs</a>}{tab === 'subscribe' && <a className="cm-btn" href="/api/admin/export/subscribers.csv"><Icon n="dl" /> Export CSV</a>}
+        {tab === 'all' && <a className="cm-btn" href="/api/admin/export/contact.csv"><Icon n="dl" /> Export CSV</a>}
+        {apps && <span className="cm-row"><a className="cm-btn" href={`/api/admin/export/${tab === 'job' ? 'job' : tab === 'internship' ? 'internship' : 'applications'}.csv`}><Icon n="dl" /> Export {tab === 'job' ? 'job' : tab === 'internship' ? 'internship' : 'all'} CSV</a></span>}</div>
       <div className="cm-tabs">{(apps ? [['apps', 'All applications'], ['job', 'Job applications'], ['internship', 'Internship applications']] : [['all', 'Enquiries'], ['subscribe', 'Subscribers']]).map(([k, l]) => <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{l}</button>)}</div>
       {!rows ? <p>Loading…</p> : !shown.length ? <p className="cm-muted">Nothing here yet.</p> : (
         <ul className="cm-inbox">{shown.map((r) => (

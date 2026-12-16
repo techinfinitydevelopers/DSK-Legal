@@ -119,6 +119,12 @@ export function cleanForm(id, raw) {
 export function saveForm(id, raw) { const f = cleanForm(id, raw); const all = saved(); all[id] = f; writeJson('forms', all); return f; }
 export function resetForm(id) { const all = saved(); delete all[id]; writeJson('forms', all); return FORMS[id].def; }
 
+/** Key an application answer is stored under: the question label, prefixed with its section when the same label repeats in the form (Institute / Year of Passing for SSC, HSC, Graduation…). */
+export function answerKey(form, section, f) {
+  const n = form.sections.reduce((c, s) => c + s.fields.filter((x) => x.label === f.label).length, 0);
+  return n > 1 ? `${section.title} – ${f.label}` : f.label;
+}
+
 const visible = (f, v) => !f.showIf || (f.showIf.any ? !!str(v[f.showIf.id], 4000) : str(v[f.showIf.id], 4000) === f.showIf.eq);
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -146,11 +152,11 @@ export function readSubmission(type, values, hasFile) {
       if (Number.isNaN(n) || (f.min != null && n < f.min) || (f.max != null && n > f.max)) return { error: `“${label}” must be a valid number${f.min != null || f.max != null ? ` between ${f.min ?? '…'} and ${f.max ?? '…'}` : ''}.` };
     }
     if (f.type === 'select' && f.source !== 'jobs' && !(f.options || []).includes(val)) return { error: `Choose one of the listed options for: ${label}` };
-    data[type === 'contact' ? f.id : label] = val;
+    data[type === 'contact' ? f.id : answerKey(form, s, f)] = val;
   }
   if (type !== 'contact') { // applications: the first answer is the applicant's name
     const first = form.sections[0].fields[0];
-    const nm = first && data[first.label];
+    const nm = first && data[answerKey(form, form.sections[0], first)];
     if (nm && !('name' in data)) data.name = nm;
   }
   if (form.confirm && !v._confirm) return { error: 'Please confirm the declaration.' };
