@@ -129,3 +129,6 @@
 /* home practice panel: show the photo at full strength; only the bottom fades to dark for the title + button */
 .v2 .x-pabg { opacity: 1; background-size: cover; background-position: center; }
 .v2 .x-pashade { background: linear-gradient(180deg, rgba(10,10,10,0) 40%, rgba(10,10,10,.82) 100%); }
+/* quick cross-fade instead of fading up from black */
+.v2 .x-pabg { animation: pbg4 .3s ease both; }
+@keyframes pbg4 { from { opacity: .35; } to { opacity: 1; } }

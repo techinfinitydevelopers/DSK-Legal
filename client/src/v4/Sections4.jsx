@@ -167,6 +167,8 @@ export function Practice2({ data }) {
   const all = data.items.map((name, i) => { const m = PRACTICE[name] || { cat: 'Advisory', desc: '' }; return { name, i, ...m, desc: PRACTICE_PAGES[i]?.intro?.[0] || m.desc }; });
   const list = all.filter((x) => cat === 'All' || x.cat === cat);
   const [active, setActive] = useState(all[0].name);
+  // Warm the browser cache with every practice photo so hovering never shows an empty (black) panel while a photo downloads.
+  useEffect(() => { PRACTICE_IMG.forEach((u) => { if (u) { const im = new Image(); im.decoding = 'async'; im.src = u; } }); }, []);
   const cur = list.find((x) => x.name === active) || list[0];
 
   return (
