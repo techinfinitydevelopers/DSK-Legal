@@ -459,3 +459,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Verified offline with mocked fetch only (token call, sendMail 202 path, error path). Not tested against real Microsoft. Large CVs (up to 5 MB, about 7 MB as base64 MIME) untested against Graph limits.
 - Mailbox password was shared in chat; the user was told to rotate it.
 - ATS notes: live dsklegal.com uses an Elementor 3-step job form, no external ATS. Ideas not built: AI CV screening, Excel export by category (internship / job role), status and notes in the admin Inbox, rebuilding our Apply form to match the live 3-step form.
+
+## Build log — 2026-12-16 (home practice photos, round 2)
+- 5 new photos (576x520, square-cropped to 1000x1000) added to the home practice panel: security-guard scene → Corporate & Securities (practice-3), dominoes → Crisis Management (practice-4), witness oath → White Collar Crime (practice-14), mortgage refinancing → Real Estate (practice-12), family estate plan → Private Clients (practice-10; user listed only 4 areas but sent 5 images). All 14 areas now have their own photo. Home panel only. Verified crops visually; not browser-tested.
