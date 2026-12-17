@@ -1,7 +1,7 @@
 // DSK Legal team directory for /v2/people — sourced from dsklegal.com/team-member and each /team/<slug> profile
 // (scraped 2026-11-03). Photos are local copies in public/img/team/<slug>.jpg.
 
-export const LEVELS = ["Managing Partner","Deputy Managing Partner","Partner","Resident Partner","Associate Partner","Consultant","Counsel","Firm Management"];
+export const LEVELS = ["Managing Partner","Deputy Managing Partner","Partner","Associate Partner"];
 export const OFFICES = ["Bengaluru","Chennai","Delhi","Dubai","Mumbai","Pune"];
 export const PRACTICES = ["Banking and Finance","Competition & Antitrust","Corporate and Securities","Crisis Management","Dispute Resolution","Intellectual Property","International Trade and Customs","Labour and Employment","Media, Entertainment and Sports","Private Clients","Projects, Energy, and Infrastructure","Real Estate","Technology","White Collar Crime"];
 
@@ -3045,7 +3045,7 @@ export const PEOPLE = [
   "name": "Vinodh Kumar",
   "first": "Vinodh",
   "last": "Kumar",
-  "level": "Resident Partner",
+  "level": "Partner",
   "office": "Dubai",
   "phone": "+91-22-6658-8000",
   "phone2": "+971(50) 4504026",
@@ -3205,7 +3205,7 @@ export const PEOPLE = [
   "name": "Akanksha Tiwary",
   "first": "Akanksha",
   "last": "Tiwary",
-  "level": "Associate Partner",
+  "level": "Partner",
   "office": "Mumbai",
   "phone": "+91-22-6658-8000",
   "email": "akanksha.tiwary@dsklegal.com",
@@ -3315,56 +3315,6 @@ export const PEOPLE = [
    "Anisha has been recognized as“Rising Star” for two consecutive years by IFLR1000 2025 and IFLR1000 2024 for ‘Restructuring and Insolvency’.",
    "She has also been recognized as “Recommended Lawyer” by Legal 500 Asia-Pacific 2025 for ‘Restructuring and Insolvency’."
   ]
- },
- {
-  "slug": "arurima-dey",
-  "name": "Arurima Dey",
-  "first": "Arurima",
-  "last": "Dey",
-  "level": "Associate Partner",
-  "office": "Mumbai",
-  "phone": "+91-22-6658-8000",
-  "email": "arurima.dey@dsklegal.com",
-  "linkedin": "https://www.linkedin.com/in/arurima-dey-0911b619/",
-  "photo": "/img/team/arurima-dey.jpg",
-  "practices": [
-   "Banking and Finance",
-   "Real Estate"
-  ],
-  "tags": [
-   "Banking and Finance",
-   "Real Estate"
-  ],
-  "sectors": [
-   "Construction",
-   "Hospitality",
-   "Infrastructure"
-  ],
-  "education": [
-   "BA.LLB, Symbiosis International University"
-  ],
-  "memberships": [
-   "The Bar Council of West Bengal"
-  ],
-  "languages": [
-   "English",
-   "Hindi"
-  ],
-  "bio": [
-   "Arurima is a part of the firm’s real estate and banking and finance practice group.",
-   "Her domain specialization involves financing transactions in real estate, manufacturing, pharmaceutical, infrastructure and allied sectors. Her primary focus is on all forms of debt funding, debt restructuring and asset management. She regularly advises clients on devising strategies and implementing structures for various financing and debt restructuring transactions.",
-   "Arurima’s experience also includes advising various banks, NBFC’s and offshore and domestic funds on enforcement and dispute resolution strategies in default situations.",
-   "She graduated from Symbiosis Law School, Pune in 2013."
-  ],
-  "activities": [],
-  "matters": [
-   "Advised HDFC Capital Affordable Real Estate Fund – 3 in its debt investment of Rs. 1150,00,00,000/- in entities promoted by the Puravankara group by way of subscription to secured, unlisted, redeemable non-convertible debentures.",
-   "Advised Sunteck Realty Limited in respect of setting up of a joint platform with International Finance Corporation for developing affordable housing projects within the Mumbai Metropolitan Region.",
-   "Advised a construction and development company based out of Mumbai in availing debt investment from an American global alternative investment firm by way of issuance of secured, unlisted, redeemable non-convertible debentures.",
-   "Advised Certus Investment Management Private Limited in its debt investment of Rs. 180,00,00,000/- in Cybercity Builders and Developers Private Limited (Hyderabad) by way of subscription to secured, unlisted, redeemable non-convertible debentures.",
-   "Advised a real estate conglomerate based out of Mumbai in restructuring of its debt portfolio availed from a non-banking finance company."
-  ],
-  "awards": []
  },
  {
   "slug": "dhanashree-risbud",
@@ -4671,245 +4621,53 @@ export const PEOPLE = [
   "awards": []
  },
  {
-  "slug": "d-sivanandhan",
-  "name": "D Sivanandhan",
-  "first": "D",
-  "last": "Sivanandhan",
-  "level": "Consultant",
-  "office": "Mumbai",
-  "phone": "+91-22-6658-8000",
+  "slug": "bapsy-dastur",
+  "name": "Bapsy Dastur",
+  "first": "Bapsy",
+  "last": "Dastur",
+  "level": "Partner",
+  "office": "",
+  "phone": "",
   "email": "",
   "linkedin": "",
-  "photo": "/img/team/d-sivanandhan.jpg",
-  "practices": [],
-  "tags": [],
-  "sectors": [],
-  "education": [
-   "University of Madras"
-  ],
-  "memberships": [],
-  "languages": [
-   "English",
-   "Hindi"
-  ],
-  "bio": [
-   "Mr. D. Sivanandhan (aged 70 years) is a Post Graduate in Economics and holds a Masters in Arts degree from University of Madras. Mr. D. Sivanandhan is one of the most highly regarded IPS officers in India, with an illustrious career spanning several postings during his 35 years of service. Mr. D. Sivanandhan has dedicated his life to the eradication of corruption and organised crime and is renowned for his use of strategy and intelligence to uphold the rule of law.",
-   "Mr. Sivanandhan retired as a DGP of Maharashtra State Police in 2011. Mr. D. Sivanandhan has held several senior positions in Intelligence Bureau, Central Bureau of Investigation and Mumbai Crime Branch and has also served as Commissioner of Police of Nagpur, Thane city and Mumbai. Mr. D. Sivanandhan has worked with RBI as Security Advisor for three years from 2014.",
-   "Mr. Sivanandhan has been awarded the Meritorious Service Medal (1993), the President’s Distinguished Service Medal (2000) and also the Internal Security Medal (1998). In 2017, Mr. D. Sivanandhan was a member of the special task force in the National Security Council Secretariat (Prime Minister’s Office) for revamping India’s internal and external national security measures.",
-   "Mr. Sivanandhan was a security advisor to the Reserve Bank of India for three years and is on the Board of several prestigious companies.",
-   "Mr. Sivanandhan is Chairman of Securus First India Private Limited; a security consultancy company started by him and is also on the Board of other companies.",
-   "Mr. Sivanandhan is founder of Roti Bank Mumbai, an NGO feeding the poor and has served over 18 million meals in seven years.",
-   "Mr. Sivanandhan has also co-authored a National best seller titled “Chanakya’s seven secrets of leadership”."
-  ],
-  "activities": [],
-  "matters": [],
-  "awards": []
- },
- {
-  "slug": "sanjeev-pandey",
-  "name": "Sanjeev Pandey",
-  "first": "Sanjeev",
-  "last": "Pandey",
-  "level": "Consultant",
-  "office": "Mumbai",
-  "phone": "",
-  "email": "sanjeev.pandey@dsklegal.com",
-  "linkedin": "https://www.linkedin.com/in/sanjeev-pandey-20783a106/?originalSubdomain=in",
-  "photo": "/img/team/sanjeev-pandey.jpg",
+  "photo": "",
   "practices": [
-   "Banking and Finance"
+   "Corporate and Securities"
   ],
   "tags": [
-   "Banking and Finance"
+   "Corporate and Securities"
   ],
-  "sectors": [
-   "Corporate Restructuring and Insolvency"
-  ],
-  "education": [
-   "LLB, Mewar University"
-  ],
-  "memberships": [],
-  "languages": [
-   "English",
-   "Hindi"
-  ],
-  "bio": [
-   "Sanjeev Pandey is a Consultant at DSK Legal. He is an insolvency law expert and banking specialist with over 35 years’ experience at the State Bank of India, where he established and led SBI’s NCLT Division and oversaw 1,000+ CIRP and liquidation cases under the IBC. A qualified Insolvency Professional and Lawyer, he has also served at the IBBI, the Insolvency Law Regulator in corporate insolvency and policy roles including drafting of CIRP and Liquidation process regulations under IBC.",
-   "He carries significant global banking exposure as Executive Vice President (Treasury & Investment), SBI Singapore.",
-   "At DSK Legal, he advises on insolvency strategy, restructuring, stressed assets, and banking matters."
-  ],
-  "activities": [],
-  "matters": [],
-  "awards": []
- },
- {
-  "slug": "parag-kabadi",
-  "name": "Parag Kabadi",
-  "first": "Parag",
-  "last": "Kabadi",
-  "level": "Counsel",
-  "office": "Mumbai",
-  "phone": "+91-22-6152-6000",
-  "email": "parag.kabadi@dsklegal.com",
-  "linkedin": "https://www.linkedin.com/in/parag-kabadi-13a9bb330/",
-  "photo": "/img/team/parag-kabadi.jpg",
-  "practices": [
-   "Dispute Resolution",
-   "Real Estate",
-   "Private Clients"
-  ],
-  "tags": [
-   "Dispute Resolution",
-   "Real Estate",
-   "Private Clients"
-  ],
-  "sectors": [
-   "Construction",
-   "Infrastructure"
-  ],
-  "education": [
-   "B.Com (First Class) from MMK College Mumbai University",
-   "LLB from Govt Law College, Mumbai University"
-  ],
-  "memberships": [
-   "The Bar Council of Maharashtra and Goa"
-  ],
-  "languages": [
-   "English",
-   "Hindi",
-   "Marathi",
-   "Gujarati"
-  ],
-  "bio": [
-   "Joined the Bar in 1994. Around Thirty years of litigation experience in diverse subjects like family disputes, electricity laws, succession laws, shareholders’ disputes, environmental laws, public interest litigations, intellectual property rights, commercial litigation, enforcement of decrees and awards, etc. with special focus on property and real estate related disputes. Committed to the clients and works with an understanding of the client’s individual needs, attention to detail and a practical approach with the goal of achieving a speedy solution for the client."
-  ],
-  "activities": [],
-  "matters": [
-   "Assisted in an inter-partner dispute relating to real estate. Assisting an Indian distiller to defend an IPR Suit. Assisted a high networth individual in a SIAC arbitration invoked by multinational Japanese joint venture partner including before SIAC, assisted in arbitration between co-producers of a film."
-  ],
-  "awards": []
- },
- {
-  "slug": "anthony-julies",
-  "name": "Anthony Julies",
-  "first": "Anthony",
-  "last": "Julies",
-  "level": "Firm Management",
-  "office": "Delhi",
-  "phone": "+91-11-4661-6666",
-  "email": "julies.anthony@dsklegal.com",
-  "linkedin": "http://www.linkedin.com/in/julies-anthony-054a2844",
-  "photo": "/img/team/anthony-julies.jpg",
-  "practices": [],
-  "tags": [],
   "sectors": [],
-  "education": [
-   "Completed bachelor’s degree (Arts) from University of Delhi."
-  ],
+  "education": [],
   "memberships": [],
   "languages": [],
-  "bio": [
-   "Julies is Manager Admin responsible for Handling the entire administration of the DSK office. Handling all administration issues. Coordinating with different departments for services/payment and contracts. Making and maintaining administrative purchase related system. Coordinating with local authorities for company related legal issues. Monitoring overall office management functions.",
-   "He handles a wide range of tasks that make day-to-day operations efficient and organized. He helps organize schedules, plan meetings, and arrange travel, which supports managers and other staff. Handling budgeting tasks like tracking office supplies, ordering materials, and managing petty cash."
-  ],
+  "bio": [],
   "activities": [],
   "matters": [],
   "awards": []
  },
  {
-  "slug": "geetanjali-uday-shinde",
-  "name": "Geetanjali Uday Shinde",
-  "first": "Geetanjali",
-  "last": "Shinde",
-  "level": "Firm Management",
-  "office": "Mumbai",
+  "slug": "rathin-somnath",
+  "name": "Rathin Somnath",
+  "first": "Rathin",
+  "last": "Somnath",
+  "level": "Associate Partner",
+  "office": "",
   "phone": "",
-  "email": "geetanjali.shinde@dsklegal.com",
-  "linkedin": "http://www.linkedin.com/in/geetanjali-shinde-1a570359",
-  "photo": "/img/team/geetanjali-uday-shinde.jpg",
-  "practices": [],
-  "tags": [],
+  "email": "",
+  "linkedin": "",
+  "photo": "",
+  "practices": [
+   "Corporate and Securities"
+  ],
+  "tags": [
+   "Corporate and Securities"
+  ],
   "sectors": [],
-  "education": [
-   "MSc Psychology"
-  ],
+  "education": [],
   "memberships": [],
-  "languages": [
-   "English",
-   "Hindi",
-   "Marathi"
-  ],
-  "bio": [
-   "Geetanjali brings over two decades of comprehensive HR expertise, with a proven track record in designing and implementing innovative strategies that drive employee engagement, development, and retention. Before joining our team, she was the Head of Corporate HR at Writer Corporation, where she was instrumental in reshaping the organization’s HR framework to be more employee-centric. Under her leadership, Writer saw the adoption of pioneering policies and processes, resulting in significant improvements in talent attraction, employee retention, and overall engagement.",
-   "One of Geetanjali’s hallmark achievements at Writer was leading the digital transformation of HR functions. She introduced a Digital Learning Academy that enhanced skill development through e-learning modules, a cutting-edge Human Resource Management System that streamlined HR processes, and real-time feedback platforms that enabled continuous performance and development tracking.",
-   "Prior to her impactful tenure at Writer Corporation, Geetanjali held strategic HR roles at NSEIT and Tata Consultancy Services, where she further honed her skills in talent management, organizational development, and operational efficiency.",
-   "Geetanjali is a Certified Development Centre Assessor, skilled in creating internal Development Centre forums that identify and nurture high-potential talent. Her commitment to corporate social responsibility and sustainability has been evident throughout her career, with active contributions to CSR initiatives in all her previous organizations. She is also a trained counselor and has earned certification as an Ethics Counsellor from the Tata Management Training Centre, underscoring her dedication to ethical standards and employee well-being.",
-   "Geetanjali’s depth of experience and commitment to creating a supportive, growth-oriented workplace make her an invaluable asset to our HR leadership team."
-  ],
-  "activities": [],
-  "matters": [],
-  "awards": []
- },
- {
-  "slug": "komal-sutrave",
-  "name": "Komal Sutrave",
-  "first": "Komal",
-  "last": "Sutrave",
-  "level": "Firm Management",
-  "office": "Mumbai",
-  "phone": "+91-22-6658-8000",
-  "email": "komal.sutrave@dsklegal.com",
-  "linkedin": "http://www.linkedin.com/in/komal-sutrave",
-  "photo": "/img/team/komal-sutrave.jpg",
-  "practices": [],
-  "tags": [],
-  "sectors": [],
-  "education": [
-   "BMS with PG in Tax Management"
-  ],
-  "memberships": [],
-  "languages": [
-   "English",
-   "Hindi",
-   "Marathi"
-  ],
-  "bio": [
-   "Komal specialises in strategic talent acquisition and legal recruitment. She leverages global networks to secure top professionals, driving the firm’s growth. With expertise in human capital management and technical recruiting, Komal optimizes productivity and career potential for our firm and candidates alike.",
-   "With a rigorous approach to candidate screening and strategic interviewing, Komal identifies exceptional individuals who exceed current requirements and are aligned with firms vision and values. Her specialty in legal recruitment has been instrumental in the firm’s early success, driven by meticulous market research and compensation structuring.",
-   "Komal’s unwavering commitment is to position both firm and candidate for optimal productivity and career potential, harnessing her expertise in human capital management and technical recruiting."
-  ],
-  "activities": [],
-  "matters": [],
-  "awards": []
- },
- {
-  "slug": "sandeep-maurya",
-  "name": "Sandeep Maurya",
-  "first": "Sandeep",
-  "last": "Maurya",
-  "level": "Firm Management",
-  "office": "Mumbai",
-  "phone": "+91-22-6658-8000",
-  "email": "sandeep.maurya@dsklegal.com",
-  "linkedin": "https://www.linkedin.com/in/sandeepmaurya86/",
-  "photo": "/img/team/sandeep-maurya.jpg",
-  "practices": [],
-  "tags": [],
-  "sectors": [],
-  "education": [
-   "BCA"
-  ],
-  "memberships": [],
-  "languages": [
-   "English",
-   "Hindi",
-   "Marathi"
-  ],
-  "bio": [
-   "Sandeep Maurya is an experienced IT Infrastructure & Security professional with over 15 years of expertise in managing enterprise IT environments, infrastructure operations, cybersecurity, and technology-driven transformation initiatives. As Manager – Information Technology at DSK Legal, he oversees the organization’s end-to-end IT infrastructure, network security, cloud services, disaster recovery, IT governance, and technology operations across multiple office locations.",
-   "His areas of expertise include hybrid infrastructure management (On-Premises and Microsoft 365 environments), Active Directory administration, enterprise network and firewall security, backup and disaster recovery planning, centralized storage infrastructure, vendor management, IT procurement, and service delivery management.",
-   "He has played a key role in strengthening the organization’s infrastructure capabilities, led critical infrastructure implementations, enterprise backup and recovery strategies, and technology upgrade initiatives while ensuring secure, scalable, and efficient IT operations aligned with organizational requirements. His professional focus remains on building resilient technology environments that support business continuity, operational excellence, and long-term organizational growth."
-  ],
+  "languages": [],
+  "bio": [],
   "activities": [],
   "matters": [],
   "awards": []

@@ -45,12 +45,18 @@ async function defaults(name) {
 }
 
 const cache = {};
+/** Bump a value to push new built-in content (people / practice lists) to sites that already saved a copy. */
+const SEED_REV = { people: '2026-12-17-partners', practice: '2026-12-17-partners' };
 export async function collection(name) {
   if (cache[name]) return cache[name];
   let data = readJson(name, null);
-  if (!data) {
-    data = (await defaults(name)) || [];
-    if (data.length) writeJson(name, data);
+  // One-time refresh when the built-in list changes (bump SEED_REV): replaces the saved copy with the new defaults. Edits made in the dashboard after that are kept.
+  const revs = readJson('_seedrev', {});
+  const stale = data && SEED_REV[name] && revs[name] !== SEED_REV[name];
+  if (!data || stale) {
+    const fresh = (await defaults(name)) || [];
+    if (fresh.length) { data = fresh; writeJson(name, data); if (SEED_REV[name]) writeJson('_seedrev', { ...readJson('_seedrev', {}), [name]: SEED_REV[name] }); }
+    else data = data || [];
   }
   return (cache[name] = data);
 }

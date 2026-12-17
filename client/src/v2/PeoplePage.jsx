@@ -29,7 +29,7 @@ function Avatar({ p, className = '' }) {
   const [ok, setOk] = useState(true);
   return (
     <span className={`x-pp-av ${className}`} aria-hidden="true">
-      {ok ? <img src={p.photo} alt={mediaAlt(p.photo, [p.name, p.level].filter(Boolean).join(', '))} loading="lazy" onError={() => setOk(false)} /> : initials(p)}
+      {ok && p.photo ? <img src={p.photo} alt={mediaAlt(p.photo, [p.name, p.level].filter(Boolean).join(', '))} loading="lazy" onError={() => setOk(false)} /> : initials(p)}
     </span>
   );
 }
@@ -99,7 +99,7 @@ function Directory() {
         <div className="container">
           <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>People</b></nav>
           <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'People', as: 'em' }]} />
-          <p>{PEOPLE.length} partners, counsel and firm leaders across our offices in India and the UAE. Search by name, practice, sector or office.</p>
+          <p>{PEOPLE.length} partners across our offices in India and the UAE. Search by name, practice, sector or office.</p>
           <form className="x-pp-search" role="search" onSubmit={(e) => e.preventDefault()}>
             <input maxLength={100} value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
             {f.q && <button type="button" className="x-pp-x" onClick={() => set('q', '')} aria-label="Clear search">×</button>}
@@ -231,7 +231,7 @@ function Profile({ p }) {
           <div>
             <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href={`/people`}>People</a><span>/</span><b>{p.name}</b></nav>
             <h1>{p.name}</h1>
-            <p className="x-pf-role">{p.level} · DSK Legal, {p.office}</p>
+            <p className="x-pf-role">{p.level} · DSK Legal{p.office ? `, ${p.office}` : ''}</p>
             <div className="x-pf-act">
               {p.phone && <a href={tel(p.phone)}><IconPhone /> {p.phone}</a>}
         {p.phone2 && <a href={tel(p.phone2)}><IconPhone /> {p.phone2}</a>}
@@ -254,8 +254,8 @@ function Profile({ p }) {
           <aside className="x-pf-side">
             <Side title="Key practice areas" items={p.practices} tags q="practice" only={PRACTICES} />
             <Side title="Sectors & industries" items={p.sectors} />
-            <h4>Office</h4>
-            <p><a href={`/people?office=${encodeURIComponent(p.office)}`}>{p.office}</a>{p.phone && <><br /><small>{p.phone}</small></>}</p>
+            {p.office && <><h4>Office</h4>
+            <p><a href={`/people?office=${encodeURIComponent(p.office)}`}>{p.office}</a>{p.phone && <><br /><small>{p.phone}</small></>}</p></>}
             <Side title="Education" items={p.education} />
             <Side title="Professional memberships" items={p.memberships} />
             {p.languages.length > 0 && <><h4>Languages</h4><p>{p.languages.join(', ')}</p></>}

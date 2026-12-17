@@ -72,7 +72,7 @@ function Office({ o }) {
           <div className="container x-of-teamin">
             <Reveal>
               <p className="x-kicker">People</p>
-              <p className="x-of-lead">{team} partners, counsel and firm leaders are based in our {o.city} office.</p>
+              <p className="x-of-lead">{team} partners are based in our {o.city} office.</p>
             </Reveal>
             <Magnetic><a className="x-btn x-btn-dark" href={`/people?office=${encodeURIComponent(o.city)}`}>Meet the {o.city} team <b>→</b></a></Magnetic>
           </div>

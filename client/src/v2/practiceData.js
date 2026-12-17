@@ -1,5 +1,6 @@
 // Practice-area pages for /practice/:slug — sourced from dsklegal.com (scraped 2026-11-05). Generated; re-scrape rather than hand-edit.
 
+
 export const PRACTICE_PAGES = [
  {
   "slug": "banking-and-finance",
@@ -220,12 +221,6 @@ export const PRACTICE_PAGES = [
     "slug": "anisha-kumar"
    },
    {
-    "name": "Arurima Dey",
-    "level": "Associate Partner",
-    "office": "Mumbai",
-    "slug": "arurima-dey"
-   },
-   {
     "name": "Payal Sinha",
     "level": "Associate Partner",
     "office": "Mumbai",
@@ -257,15 +252,9 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Dr. Vinay Preet Singh",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "vp-singh"
-   },
-   {
-    "name": "Sanjeev Pandey",
-    "level": "Consultant",
-    "office": "Mumbai",
-    "slug": "sanjeev-pandey"
    }
   ]
  },
@@ -741,7 +730,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Vinodh Kumar",
-    "level": "Resident Partner",
+    "level": "Partner",
     "office": "UAE",
     "slug": "vinodh-kumar"
    },
@@ -753,7 +742,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Akanksha Tiwary",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "akanksha-tiwary"
    },
@@ -765,13 +754,13 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Avinash Poojari",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "avinash-poojari"
    },
    {
     "name": "Chirag Jain",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "chirag-jain"
    },
@@ -1364,13 +1353,13 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Prachi Garg",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "prachi-garg"
    },
    {
     "name": "Rahul Sinha",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "rahul-sinha"
    },
@@ -1394,15 +1383,9 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Dr. Vinay Preet Singh",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "vp-singh"
-   },
-   {
-    "name": "Parag Kabadi",
-    "level": "Counsel",
-    "office": "Mumbai",
-    "slug": "parag-kabadi"
    }
   ]
  },
@@ -1567,7 +1550,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Dr. Vinay Preet Singh",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "vp-singh"
    }
@@ -1691,7 +1674,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Akanksha Tiwary",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "akanksha-tiwary"
    },
@@ -1959,13 +1942,13 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Chirag Jain",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "chirag-jain"
    },
    {
     "name": "Abhishek Mitra",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "abhishek-mitra"
    }
@@ -2053,7 +2036,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Akanksha Tiwary",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "akanksha-tiwary"
    },
@@ -2092,12 +2075,6 @@ export const PRACTICE_PAGES = [
     "level": "Associate Partner",
     "office": "Mumbai",
     "slug": "preeti-kumari"
-   },
-   {
-    "name": "Parag Kabadi",
-    "level": "Counsel",
-    "office": "Mumbai",
-    "slug": "parag-kabadi"
    }
   ]
  },
@@ -2351,7 +2328,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Rahul Sinha",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Mumbai",
     "slug": "rahul-sinha"
    },
@@ -2363,7 +2340,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Dr. Vinay Preet Singh",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "vp-singh"
    }
@@ -2529,7 +2506,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Vinodh Kumar",
-    "level": "Resident Partner",
+    "level": "Partner",
     "office": "UAE",
     "slug": "vinodh-kumar"
    },
@@ -2538,12 +2515,6 @@ export const PRACTICE_PAGES = [
     "level": "Associate Partner",
     "office": "Mumbai",
     "slug": "anisha-kumar"
-   },
-   {
-    "name": "Arurima Dey",
-    "level": "Associate Partner",
-    "office": "Mumbai",
-    "slug": "arurima-dey"
    },
    {
     "name": "Dhanashree Risbud",
@@ -2610,12 +2581,6 @@ export const PRACTICE_PAGES = [
     "level": "Associate Partner",
     "office": "Mumbai",
     "slug": "vishesh-karanwal"
-   },
-   {
-    "name": "Parag Kabadi",
-    "level": "Counsel",
-    "office": "Mumbai",
-    "slug": "parag-kabadi"
    }
   ]
  },
@@ -3302,7 +3267,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Chirag Jain",
-    "level": "Associate Partner",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "chirag-jain"
    },
@@ -3320,7 +3285,7 @@ export const PRACTICE_PAGES = [
    },
    {
     "name": "Abhishek Mitra",
-    "level": "Counsel",
+    "level": "Partner",
     "office": "Delhi",
     "slug": "abhishek-mitra"
    }
