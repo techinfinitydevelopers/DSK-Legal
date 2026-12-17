@@ -58,7 +58,7 @@ export function PersonEditor({ slug, toast, nav }) {
         <div className="cm-main">
           <section className="cm-box"><h2>Profile</h2><div className="cm-fgrid">
             <Field label="Full name" wide><Input v={item.name} set={set('name')} required /></Field>
-            <Field label="Level"><Select v={item.level} set={set('level')} options={LEVELS} /></Field>
+            <Field label="Designation"><Select v={item.level} set={set('level')} options={LEVELS} /></Field>
             <Field label="Office"><Select v={item.office} set={set('office')} options={OFFICES} /></Field>
             <Field label="Phone"><Input v={item.phone} set={set('phone')} /></Field>
             <Field label="Email"><Input v={item.email} set={set('email')} type="email" /></Field>

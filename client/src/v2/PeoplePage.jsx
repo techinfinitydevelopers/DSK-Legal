@@ -9,12 +9,12 @@ import { PEOPLE, LEVELS, OFFICES, PRACTICES } from './peopleData.js';
 
 /**
  * /people — team directory modelled on bakermckenzie.com/en/people: keyword search, A–Z surname filter,
- * practice / office / level filters, sort, grid ↔ list, "Showing x of y" + Load more. Filters live in the URL.
+ * practice / office / designation filters, sort, grid ↔ list, "Showing x of y" + Load more. Filters live in the URL.
  * /people/:slug — profile page. Data: v2/peopleData.js (from dsklegal.com/team-member).
  */
 const PAGE = 12;
 const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
-const SORTS = { level: 'Level', office: 'Office', surname: 'Surname' };
+const SORTS = { level: 'Designation', office: 'Office', surname: 'Surname' };
 const KEYS = ['q', 'letter', 'practice', 'office', 'level', 'sort', 'view'];
 
 const readParams = () => {
@@ -119,7 +119,7 @@ function Directory() {
             <div className="x-pp-filters">
               <Select label="Practice area" value={f.practice} onChange={(v) => set('practice', v)} options={PRACTICES} />
               <Select label="Office" value={f.office} onChange={(v) => set('office', v)} options={OFFICES} />
-              <Select label="Level" value={f.level} onChange={(v) => set('level', v)} options={LEVELS} />
+              <Select label="Designation" value={f.level} onChange={(v) => set('level', v)} options={LEVELS} />
               {active && <button className="x-pp-clear" onClick={clear}>Clear all</button>}
             </div>
             <div className="x-pp-tools">
