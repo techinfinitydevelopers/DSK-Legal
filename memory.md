@@ -487,3 +487,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-17 (People filter: Designation)
 - People page filter "Level" renamed "Designation" (same filter; URL param still `level`); sort option and admin Team editor/list labels also say Designation. Options: Managing Partner, Deputy Managing Partner, Partner, Associate Partner, Firm Management. Firm Management has no one yet — the user will say who goes there (set their designation to Firm Management in peopleData.js and bump SEED_REV in store.js, or edit in admin).
+
+## Build log — 2026-12-17 (Corporate banner + office photos)
+- Corporate and Securities practice page banner (practice-banner-3.jpg, index 2 of BANNER) replaced with the two-people document review image (2000x667).
+- Office photos replaced from "11.12.2026 - DSK Office Images INDIA" (2100x1917 each): office-1 Mumbai, 2 Delhi, 3 Bengaluru, 4 Pune, 5 Chennai, 6 Dubai (1400 wide) plus the narrow strips office-N-s.jpg (220x1002, centre crop). office-7 (Abu Dhabi) unchanged: no new photo supplied.
