@@ -469,3 +469,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Columns: S.No, Submitted on (IST), Applied for (combined only), one column per form question in form order, CV file, CV attached, Status. UTF-8 BOM + CRLF so Excel opens it cleanly; cells starting with = + - @ are prefixed with ' (formula injection).
 - Fix: application answers are stored by label, and repeated labels (Institute, Year of Passing, Out of… in SSC/HSC/Graduation/PG/PhD/Certification) overwrote each other. `answerKey()` in forms.js now prefixes the section title ("HSC – Institute") when a label repeats. Entries submitted before this change still contain only the last value of repeated labels (data already lost).
 - Tested locally with a seeded job application + CV: 62 columns, values in distinct columns. Not pushed yet.
+
+## Build log — 2026-12-17 (Corporate & Securities photo)
+- Home practice panel: practice-3.jpg (Corporate and Securities) replaced with the two-people document review photo (square centre crop, 1000x1000). Previous security-guard image removed.
