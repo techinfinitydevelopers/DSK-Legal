@@ -114,7 +114,7 @@ export async function mountCms(app, dist) {
 
   if (fs.existsSync(dist)) {
     app.use(express.static(dist, { index: false }));
-    const STATIC = new Set(['/', '/about', '/awards', '/people', '/practice', '/sectors', '/knowledge', '/careers', '/careers/internship', '/careers/apply', '/contact', '/faq', '/admin', '/privacy-policy', '/terms-and-conditions', '/disclaimer', '/email-disclaimer']);
+    const STATIC = new Set(['/', '/about', '/awards', '/people', '/practice', '/sectors', '/knowledge', '/careers', '/careers/internship', '/careers/apply', '/contact', '/client-portal', '/faq', '/admin', '/privacy-policy', '/terms-and-conditions', '/disclaimer', '/email-disclaimer']);
     /** Does this URL exist? Unknown ones still get the app shell (it draws the 404 page) but with a real 404 status. */
     const exists = async (p) => {
       p = p.replace(/\/+$/, '') || '/';

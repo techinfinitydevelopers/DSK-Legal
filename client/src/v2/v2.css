@@ -1142,3 +1142,30 @@
   .x-jt td:first-child { display: none; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* client portal / fee payment: /client-portal */
+.x-pay { display: grid; grid-template-columns: 1.25fr 1fr; gap: 60px; align-items: start; }
+.x-pay-card { background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: var(--r); padding: 38px; box-shadow: 0 40px 80px -50px rgba(0,0,0,.35); display: grid; gap: 20px; position: relative; overflow: hidden; }
+.x-pay-card::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--red), var(--coral, #ff6b5a)); }
+.x-pay-card label { display: grid; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+.x-pay-card label small { font-weight: 400; opacity: .6; }
+.x-pay-card input { width: 100%; padding: 14px 16px; border: 1px solid rgba(0,0,0,.15); border-radius: 8px; font: inherit; font-weight: 400; background: #fafafa; transition: border-color .2s, box-shadow .2s; }
+.x-pay-card input:focus { outline: 0; border-color: var(--red); box-shadow: 0 0 0 3px rgba(225,30,37,.14); background: #fff; }
+.x-pay-card input[aria-invalid="true"] { border-color: var(--red); }
+.x-pay-amt div { display: flex; align-items: center; gap: 10px; border-bottom: 2px solid rgba(0,0,0,.18); padding-bottom: 6px; }
+.x-pay-amt div:focus-within { border-color: var(--red); }
+.x-pay-amt i { font: 500 38px var(--serif); font-style: normal; color: var(--red); }
+.x-pay-card .x-pay-amt input { border: 0; background: transparent; font: 500 44px var(--serif); padding: 0; box-shadow: none; }
+.x-pay-quick { display: flex; flex-wrap: wrap; gap: 10px; }
+.x-pay-quick button { border: 1px solid rgba(0,0,0,.15); background: #fff; border-radius: 999px; padding: 8px 18px; font: 600 13px inherit; cursor: pointer; transition: all .2s; }
+.x-pay-quick button:hover, .x-pay-quick button.on { background: var(--red); border-color: var(--red); color: #fff; }
+.x-pay-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.x-pay-go { justify-self: start; margin-top: 6px; }
+.x-pay-go:disabled { opacity: .6; cursor: wait; }
+.x-pay-side { background: #111; color: #fff; border-radius: var(--r); padding: 38px; }
+.x-pay-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.x-pay-side li { display: grid; gap: 4px; padding-left: 18px; border-left: 2px solid var(--red); }
+.x-pay-side li span { font-size: 14px; line-height: 1.6; opacity: .75; }
+.x-pay-help { margin: 28px 0 0; font-size: 14px; opacity: .8; }
+.x-pay-help a { color: #fff; text-decoration: underline; }
+@media (max-width: 900px) { .x-pay { grid-template-columns: 1fr; gap: 30px; } .x-pay-two { grid-template-columns: 1fr; } .x-pay-card, .x-pay-side { padding: 26px; } }

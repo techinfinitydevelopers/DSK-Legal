@@ -495,3 +495,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-18: Team photo sizes
 - Archive grid card photo: 280x280 square; profile page photo: 150x220 portrait (v2.css .x-pp-list.grid .x-pp-av, .x-pf-av). Not pushed.
+
+## Build log — 2026-12-18: Client portal payment page
+- /client-portal: PaymentPage.jsx (amount, quick amounts, optional name/email/invoice ref), styles in v2.css (.x-pay*), POST /api/payments/checkout in server/index.js returns gateway URL from env PAYMENT_CHECKOUT_URL (503 until set). Gateway not chosen yet. Not pushed.

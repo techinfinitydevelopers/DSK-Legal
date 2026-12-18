@@ -28,6 +28,19 @@ app.get('/api/home', async (_req, res) => {
   res.json(out);
 });
 
+// Fee payment: returns the hosted checkout URL. Set PAYMENT_CHECKOUT_URL (gateway payment page/link) to enable; amount, ref and email are appended as query parameters.
+app.post('/api/payments/checkout', (req, res) => {
+  const amount = Math.round(Number(req.body?.amount));
+  if (!(amount >= 1 && amount <= 10000000)) return res.status(400).json({ error: 'Enter a valid amount in INR.' });
+  const base = process.env.PAYMENT_CHECKOUT_URL;
+  if (!base) return res.status(503).json({ error: 'Online payment is being set up and is not yet available.' });
+  const u = new URL(base);
+  u.searchParams.set('amount', String(amount));
+  const ref = String(req.body?.ref || '').slice(0, 40); if (ref) u.searchParams.set('ref', ref);
+  const email = String(req.body?.email || '').slice(0, 120); if (email) u.searchParams.set('email', email);
+  res.json({ url: u.toString() });
+});
+
 if (CMS) {
   const { mountCms } = await import('./cms/mount.js');
   await mountCms(app, dist);
