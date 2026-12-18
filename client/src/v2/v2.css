@@ -615,7 +615,7 @@
 .x-pp-count { margin: 22px 0 18px; font-size: 13px; color: #666; }
 
 .x-pp-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
-.x-pp-list.grid { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.x-pp-list.grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 .x-pp-card { display: flex; flex-direction: column; border-radius: 16px; background: linear-gradient(180deg, #fff, #fafafa); border: 1px solid #e6e6e9; border-top: 3px solid var(--red); box-shadow: 0 1px 0 #fff inset, 0 1px 2px rgba(0,0,0,.04), 0 8px 24px -12px rgba(0,0,0,.12); overflow: hidden; transition: transform .35s var(--e), box-shadow .35s; animation: fadeUp .5s var(--e) both; }
 .x-pp-card:hover { transform: translateY(-4px); box-shadow: 0 1px 0 #fff inset, 0 2px 4px rgba(0,0,0,.05), 0 18px 40px -16px rgba(0,0,0,.2); }
 .x-pp-main { display: flex; gap: 16px; align-items: center; padding: 24px 22px 20px; flex: 1; }
@@ -638,7 +638,7 @@
 .x-pp-more { text-align: center; margin-top: 40px; }
 
 .x-pf-top { display: flex; gap: 36px; align-items: center; }
-.x-pf-av { width: 150px; height: 150px; font-size: 48px; }
+.x-pf-av { width: 150px; height: 220px; font-size: 48px; border-radius: 8px; }
 .x-pf-hero h1 { font-size: clamp(38px, 5.5vw, 72px); }
 .x-pf-role { color: #ccc; }
 .x-pf-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
@@ -673,7 +673,7 @@
   .x-pp-tools { width: 100%; justify-content: space-between; }
   .x-pp-az button { width: 30px; height: 30px; font-size: 12px; }
   .x-pf-top { flex-direction: column; align-items: flex-start; gap: 22px; }
-  .x-pf-av { width: 96px; height: 96px; font-size: 32px; }
+  .x-pf-av { width: 150px; height: 220px; font-size: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .x-pp-card { animation: none; } }
 /* people: real photos + profile side lists */
@@ -1118,7 +1118,7 @@
 /* People photos: square instead of round */
 .x-pp-av { border-radius: 10px; }
 .x-pp-list.grid .x-pp-main { flex-direction: column; align-items: stretch; padding: 0 0 16px; }
-.x-pp-list.grid .x-pp-av { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 0; font-size: 44px; }
+.x-pp-list.grid .x-pp-av { width: 280px; max-width: 100%; height: 280px; aspect-ratio: 1 / 1; border-radius: 0; font-size: 44px; }
 .x-pp-list.grid .x-pp-txt { padding: 0 22px; }
 .x-pp-list.list .x-pp-av { border-radius: 8px; }
 

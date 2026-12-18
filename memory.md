@@ -492,3 +492,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Corporate and Securities practice page banner (practice-banner-3.jpg, index 2 of BANNER) replaced with the two-people document review image (2000x667).
 - Office photos replaced from "11.12.2026 - DSK Office Images INDIA" (2100x1917 each): office-1 Mumbai (separate image supplied by the user, not the folder one), 2 Delhi, 3 Bengaluru, 4 Pune, 5 Chennai, 6 Dubai (1400 wide) plus the narrow strips office-N-s.jpg (220x1002, centre crop). office-7 (Abu Dhabi) unchanged: no new photo supplied.
 - 2026-12-17: Abu Dhabi office photo (office-7.jpg and -s) now uses the Dubai image (copy of office-6), per the user.
+
+## Build log — 2026-12-18: Team photo sizes
+- Archive grid card photo: 280x280 square; profile page photo: 150x220 portrait (v2.css .x-pp-list.grid .x-pp-av, .x-pf-av). Not pushed.
