@@ -23,23 +23,24 @@ export default function OfficePage() {
 const Row = ({ k, children }) => <div className="x-of-row"><dt>{k}</dt><dd>{children}</dd></div>;
 
 function Office({ o }) {
-  const team = PEOPLE.filter((p) => p.office === o.city).length;
+  const pc = o.peopleCity ?? o.city;
+  const team = pc ? PEOPLE.filter((p) => p.office === pc).length : 0;
   const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.mapQuery)}`;
   // structured data so search engines can show the office address and phone
   useEffect(() => {
     const s = document.createElement('script'); s.type = 'application/ld+json';
-    s.text = JSON.stringify({ '@context': 'https://schema.org', '@type': 'LegalService', name: `DSK Legal — ${o.title}`, url: window.location.href, telephone: o.phone, email: o.email, address: { '@type': 'PostalAddress', streetAddress: o.address.slice(0, -1).join(' '), addressLocality: o.city, postalCode: (o.address.at(-1).match(/\d{6}/) || [''])[0], addressCountry: 'IN' } });
+    s.text = JSON.stringify({ '@context': 'https://schema.org', '@type': 'LegalService', name: `DSK Legal — ${o.title}`, url: window.location.href, telephone: o.phone, email: o.email, address: { '@type': 'PostalAddress', streetAddress: o.address.slice(0, -1).join(' '), addressLocality: o.city, postalCode: (o.address.at(-1).match(/\d{6}/) || [''])[0], addressCountry: o.country || 'IN' } });
     document.head.appendChild(s);
     return () => s.remove();
   }, [o]);
   return (
     <>
-      <PageHero crumbs={[['Our offices']]} parts={[{ text: `${o.city}` }, { text: 'Office', as: 'em' }]} lede={`How to find and contact DSK Legal’s ${o.city} office.`} />
+      <PageHero crumbs={[['Our offices']]} parts={[{ text: o.title.replace(/ Office$/, '') }, { text: /Office$/.test(o.title) ? 'Office' : '', as: 'em' }].filter((x) => x.text)} lede={`How to find and contact DSK Legal’s ${o.title}.`} />
       <section className="x-sec x-of">
         <div className="container x-of-in">
           <Reveal className="x-of-card">
             <p className="x-kicker">Address</p>
-            <h2>{o.city}</h2>
+            <h2>{o.title}</h2>
             <p className="x-of-firm">DSK Legal</p>
             <address>{o.address.map((l) => <span key={l}>{l}</span>)}</address>
             <dl>
@@ -61,8 +62,8 @@ function Office({ o }) {
         <div className="container x-of-formin">
           <Reveal className="x-head">
             <p className="x-kicker">Write to us</p>
-            <h2 className="x-of-fh">Send a message to our {o.city} office</h2>
-            <p className="x-p">Share a few details and a member of our {o.city} team will get back to you.</p>
+            <h2 className="x-of-fh">Send a message to our {o.title}</h2>
+            <p className="x-p">Share a few details and a member of our team will get back to you.</p>
           </Reveal>
           <Reveal delay={120}><ContactForm topic={o.title} prefill={false} columns={2} /></Reveal>
         </div>
@@ -74,7 +75,7 @@ function Office({ o }) {
               <p className="x-kicker">People</p>
               <p className="x-of-lead">{team} partners are based in our {o.city} office.</p>
             </Reveal>
-            <Magnetic><a className="x-btn x-btn-dark" href={`/people?office=${encodeURIComponent(o.city)}`}>Meet the {o.city} team <b>→</b></a></Magnetic>
+            <Magnetic><a className="x-btn x-btn-dark" href={`/people?office=${encodeURIComponent(pc)}`}>Meet the {o.city} team <b>→</b></a></Magnetic>
           </div>
         </section>
       )}
