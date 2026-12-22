@@ -507,3 +507,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-22: Partner photos
 - 52 partner photos from "21.12.2026 - DSK - Partner Images" resized to 600x800 JPG (img/team/<slug>-2.jpg); Viral Rathod and Kirat Singh Nagra deliberately excluded. Mahip_Singh mapped to Mahip Singh Sikarwar. SEED_REV people bumped to 2026-12-22-photos so Railway refreshes people (admin edits to people are reset once).
+
+## Build log — 2026-12-22: UAE partner photos + profile border
+- Photos from "17.12.2026 - DSK UAE Partners" for Abhishek Mitra, Anand Desai, Bapsy Dastur, Rathin Somnath (600x750). Sajit/Vinodh kept from the 21.12 batch; Moitreyee Banerjee not on our site. Profile photo (.x-pf-av) gets the UAE-site border: 2.4px #d7d8db, radius 12px, soft shadow. SEED_REV people 2026-12-22-photos2.

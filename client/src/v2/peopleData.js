@@ -16,7 +16,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "anand.desai@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/anand-desai-5a8745/",
-  "photo": "/img/team/anand-desai.jpg",
+  "photo": "/img/team/anand-desai-2.jpg",
   "practices": [
    "Crisis Management",
    "Dispute Resolution",
@@ -223,7 +223,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "abhishek.mitra@dsklegal.com",
   "linkedin": "http://www.linkedin.com/in/abhishek-mitra-69547567",
-  "photo": "/img/team/abhishek-mitra.jpg",
+  "photo": "/img/team/abhishek-mitra-2.jpg",
   "practices": [
    "Technology",
    "Media, Entertainment and Sports"
@@ -4630,7 +4630,7 @@ export const PEOPLE = [
   "phone": "",
   "email": "",
   "linkedin": "",
-  "photo": "",
+  "photo": "/img/team/bapsy-dastur-2.jpg",
   "practices": [
    "Corporate and Securities"
   ],
@@ -4656,7 +4656,7 @@ export const PEOPLE = [
   "phone": "",
   "email": "",
   "linkedin": "",
-  "photo": "",
+  "photo": "/img/team/rathin-somnath-2.jpg",
   "practices": [
    "Corporate and Securities"
   ],
