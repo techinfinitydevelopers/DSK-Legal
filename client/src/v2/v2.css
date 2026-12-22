@@ -615,7 +615,7 @@
 .x-pp-count { margin: 22px 0 18px; font-size: 13px; color: #666; }
 
 .x-pp-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
-.x-pp-list.grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.x-pp-list.grid { grid-template-columns: repeat(auto-fill, 280px); justify-content: center; }
 .x-pp-card { display: flex; flex-direction: column; border-radius: 16px; background: linear-gradient(180deg, #fff, #fafafa); border: 1px solid #e6e6e9; border-top: 3px solid var(--red); box-shadow: 0 1px 0 #fff inset, 0 1px 2px rgba(0,0,0,.04), 0 8px 24px -12px rgba(0,0,0,.12); overflow: hidden; transition: transform .35s var(--e), box-shadow .35s; animation: fadeUp .5s var(--e) both; }
 .x-pp-card:hover { transform: translateY(-4px); box-shadow: 0 1px 0 #fff inset, 0 2px 4px rgba(0,0,0,.05), 0 18px 40px -16px rgba(0,0,0,.2); }
 .x-pp-main { display: flex; gap: 16px; align-items: center; padding: 24px 22px 20px; flex: 1; }
@@ -1169,3 +1169,5 @@
 .x-pay-help { margin: 28px 0 0; font-size: 14px; opacity: .8; }
 .x-pay-help a { color: #fff; text-decoration: underline; }
 @media (max-width: 900px) { .x-pay { grid-template-columns: 1fr; gap: 30px; } .x-pay-two { grid-template-columns: 1fr; } .x-pay-card, .x-pay-side { padding: 26px; } }
+.x-pp-list.grid .x-pp-av img { object-position: center top; }
+@media (max-width: 320px) { .x-pp-list.grid { grid-template-columns: 1fr; } }

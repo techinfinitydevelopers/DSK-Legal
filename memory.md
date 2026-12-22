@@ -510,3 +510,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-22: UAE partner photos + profile border
 - Photos from "17.12.2026 - DSK UAE Partners" for Abhishek Mitra, Anand Desai, Bapsy Dastur, Rathin Somnath (600x750). Sajit/Vinodh kept from the 21.12 batch; Moitreyee Banerjee not on our site. Profile photo (.x-pf-av) gets the UAE-site border: 2.4px #d7d8db, radius 12px, soft shadow. SEED_REV people 2026-12-22-photos2.
+
+## Build log — 2026-12-22: Archive photo position
+- Team archive grid: 280px columns (no white gap), photo aligned to top (object-position center top).
