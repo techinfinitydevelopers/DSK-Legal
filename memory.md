@@ -501,3 +501,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-18: Office location pages
 - Replicated /offices/<slug> (Mumbai structure) for all 8 offices from dsklegal.com/contact: mumbai, mumbai-litigation, new-delhi, bengaluru, chennai, pune, dubai, abu-dhabi. Data in client/src/v2/officeData.js (peopleCity maps to the team filter; country for schema). Footer office labels link automatically. Not pushed.
+
+## Build log — 2026-12-22: Office strips in colour
+- Home offices panel: closed strips no longer grayscale (v2.css .x-off img filter brightness(.8)).
