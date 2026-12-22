@@ -504,3 +504,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-22: Office strips in colour
 - Home offices panel: closed strips no longer grayscale (v2.css .x-off img filter brightness(.8)).
+
+## Build log — 2026-12-22: Partner photos
+- 52 partner photos from "21.12.2026 - DSK - Partner Images" resized to 600x800 JPG (img/team/<slug>-2.jpg); Viral Rathod and Kirat Singh Nagra deliberately excluded. Mahip_Singh mapped to Mahip Singh Sikarwar. SEED_REV people bumped to 2026-12-22-photos so Railway refreshes people (admin edits to people are reset once).

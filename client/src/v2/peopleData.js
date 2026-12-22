@@ -91,7 +91,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "sajit.suvarna@dsklegal.com",
   "linkedin": "",
-  "photo": "/img/team/sajit-suvarna.jpg",
+  "photo": "/img/team/sajit-suvarna-2.jpg",
   "practices": [
    "Real Estate",
    "Dispute Resolution",
@@ -279,7 +279,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "abhisheksingh.baghel@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/abhishek-singh-baghel-48229b9/",
-  "photo": "/img/team/abhishek-singh-baghel.jpg",
+  "photo": "/img/team/abhishek-singh-baghel-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Competition and Antitrust",
@@ -339,7 +339,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "ajay.shaw@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/ajay-shaw-631a147/",
-  "photo": "/img/team/ajay-shaw.jpg",
+  "photo": "/img/team/ajay-shaw-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Banking and Finance",
@@ -454,7 +454,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "anjan.dasgupta@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/anjandasgupta/",
-  "photo": "/img/team/anjan-dasgupta.jpg",
+  "photo": "/img/team/anjan-dasgupta-2.jpg",
   "practices": [
    "Banking and Finance",
    "Projects, Energy & Infrastructure",
@@ -530,7 +530,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "ankit.jain@dsklegal.com",
   "linkedin": "",
-  "photo": "/img/team/ankit-jain.jpg",
+  "photo": "/img/team/ankit-jain-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Projects, Energy & Infrastructure"
@@ -580,7 +580,7 @@ export const PEOPLE = [
   "phone": "+91 98409 52025",
   "email": "anu.prabhu@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/anu-d-rose-prabhu-55461641/",
-  "photo": "/img/team/anu-drose-prabhu.jpg",
+  "photo": "/img/team/anu-drose-prabhu-2.jpg",
   "practices": [
    "Real Estate",
    "Dispute Resolution"
@@ -627,7 +627,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "aparajit.bhattacharya@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/aparajit-bhattacharya-657a692/",
-  "photo": "/img/team/aparajit-bhattacharya.jpg",
+  "photo": "/img/team/aparajit-bhattacharya-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Crisis Management",
@@ -750,7 +750,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "ashish.pahariya@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/ashish-pahariya-534b51306/",
-  "photo": "/img/team/ashish-pahariya-2.jpg",
+  "photo": "/img/team/ashish-pahariya-2-2.jpg",
   "practices": [
    "Banking and Finance",
    "Corporate and Securities",
@@ -808,7 +808,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "avinash.khard@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/avinash-kumar-khard-51649b15/",
-  "photo": "/img/team/avinash-kumar-khard.jpg",
+  "photo": "/img/team/avinash-kumar-khard-2.jpg",
   "practices": [
    "Banking and Finance",
    "Projects, Energy & Infrastructure"
@@ -863,7 +863,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "avinash.poojari@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/avinash-poojari-a7a2534b/",
-  "photo": "/img/team/avinash-poojari.jpg",
+  "photo": "/img/team/avinash-poojari-2.jpg",
   "practices": [
    "Corporate and Securities"
   ],
@@ -968,7 +968,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "chandrima.mitra@dsklegal.com",
   "linkedin": "http://linkedin.com/in/chandrima-mitra-7938034",
-  "photo": "/img/team/chandrima-mitra.jpg",
+  "photo": "/img/team/chandrima-mitra-2.jpg",
   "practices": [
    "Media and Entertainment",
    "Intellectual Property Rights",
@@ -1085,7 +1085,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "dinesh.pardasani@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/dinesh-pardasani-4a784886/",
-  "photo": "/img/team/dinesh-pardasani.jpg",
+  "photo": "/img/team/dinesh-pardasani-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Projects, Energy & Infrastructure",
@@ -1147,7 +1147,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "vinay.singh@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/vinaypreetsinghbjp/",
-  "photo": "/img/team/vp-singh.jpg",
+  "photo": "/img/team/vp-singh-2.jpg",
   "practices": [
    "Banking and Finance",
    "Dispute Resolution",
@@ -1203,7 +1203,7 @@ export const PEOPLE = [
   "phone": "+91-22-6152-6000",
   "email": "ekta.tyagi@dsklegal.com",
   "linkedin": "http://linkedin.com/in/ekta-tyagi-411a00ab",
-  "photo": "/img/team/ekta-tyagi.jpg",
+  "photo": "/img/team/ekta-tyagi-2.jpg",
   "practices": [
    "Dispute Resolution",
    "White Collar Crime"
@@ -1261,7 +1261,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "gaurav.mistry@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/gaurav-mistry-257a1182/",
-  "photo": "/img/team/gaurav-mistry.jpg",
+  "photo": "/img/team/gaurav-mistry-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Media & Entertainment",
@@ -1334,7 +1334,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "harvinder.singh@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/harvindersingh77/",
-  "photo": "/img/team/harvinder-singh.jpg",
+  "photo": "/img/team/harvinder-singh-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Projects, Energy & Infrastructure",
@@ -1394,7 +1394,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "hemang.parekh@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/hemang-parekh-87367a46/",
-  "photo": "/img/team/hemang-parekh.jpg",
+  "photo": "/img/team/hemang-parekh-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Crisis Management",
@@ -1572,7 +1572,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "kanika.nayar@dsklegal.com",
   "linkedin": "https://in.linkedin.com/in/kanika-chaudhary-nayar-2b181716",
-  "photo": "/img/team/kanika-chaudhary-nayar.jpg",
+  "photo": "/img/team/kanika-chaudhary-nayar-2.jpg",
   "practices": [
    "Competition and Antitrust",
    "Dispute Resolution"
@@ -1679,7 +1679,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "kartik.yadav@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/kartik-yadav-4b859415/",
-  "photo": "/img/team/kartik-yadav.jpg",
+  "photo": "/img/team/kartik-yadav-2.jpg",
   "practices": [
    "Dispute Resolution",
    "White-Collar Crime",
@@ -1741,7 +1741,7 @@ export const PEOPLE = [
   "phone": "+91 044 4793 0993",
   "email": "kavita.pancholi@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/kavita-pancholi-a7901623/",
-  "photo": "/img/team/kavita-pancholi.jpg",
+  "photo": "/img/team/kavita-pancholi-2.jpg",
   "practices": [
    "Corporate and M&A",
    "Private Equity",
@@ -1855,7 +1855,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "mayank.mehta@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/mayank-mehta-69126b157/",
-  "photo": "/img/team/mayank-mehta.jpg",
+  "photo": "/img/team/mayank-mehta-2.jpg",
   "practices": [
    "Private Clients",
    "Banking and Finance",
@@ -1910,7 +1910,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "mitali.naik@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/mitali-wagle-naik-ab2aa625/",
-  "photo": "/img/team/mitali-naik.jpg",
+  "photo": "/img/team/mitali-naik-2.jpg",
   "practices": [
    "Real Estate"
   ],
@@ -2186,7 +2186,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "pranav.vyas@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/pranavvyas1/",
-  "photo": "/img/team/pranav-vyas-2.jpg",
+  "photo": "/img/team/pranav-vyas-2-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Crisis Management"
@@ -2240,7 +2240,7 @@ export const PEOPLE = [
   "phone": "+91-22-6152-6000",
   "email": "rahul.sinha@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/rahul-sinha-4333b749",
-  "photo": "/img/team/rahul-sinha.jpg",
+  "photo": "/img/team/rahul-sinha-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Projects, Energy & Infrastructure"
@@ -2289,7 +2289,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "rishi.anand@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/rishi-anand-0563457/",
-  "photo": "/img/team/rishi-anand.jpg",
+  "photo": "/img/team/rishi-anand-2.jpg",
   "practices": [
    "Technology",
    "Corporate and Securities",
@@ -2365,7 +2365,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "roochi.loona@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/roochi-l-925501b/",
-  "photo": "/img/team/roochi-loona.jpg",
+  "photo": "/img/team/roochi-loona-2.jpg",
   "practices": [
    "Banking and Finance",
    "Projects, Energy & Infrastructure"
@@ -2427,7 +2427,7 @@ export const PEOPLE = [
   "phone": "+91 9819578408",
   "email": "giridhar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/meghanajoshikulkarni/",
-  "photo": "/img/team/s-v-giridhar.jpg",
+  "photo": "/img/team/s-v-giridhar-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Real Estate"
@@ -2467,7 +2467,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "sagar.kadam@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/sagar-kadam-4715a61a9/",
-  "photo": "/img/team/sagar-kadam.jpg",
+  "photo": "/img/team/sagar-kadam-2.jpg",
   "practices": [
    "Real Estate"
   ],
@@ -2636,7 +2636,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "samir.malik@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/samirmalik21/",
-  "photo": "/img/team/samir-malik.jpg",
+  "photo": "/img/team/samir-malik-2.jpg",
   "practices": [
    "Projects, Energy & Infrastructure",
    "Dispute Resolution",
@@ -2699,7 +2699,7 @@ export const PEOPLE = [
   "phone": "+91-80-6954-8770",
   "email": "sharath.chandrasekhar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/sharath-chandrasekhar-1965a2b/",
-  "photo": "/img/team/sharath-chandrasekhar-2.jpg",
+  "photo": "/img/team/sharath-chandrasekhar-2-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Banking and Finance",
@@ -2754,7 +2754,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "shruti.dogra@dsklegal.com",
   "linkedin": "https://in.linkedin.com/in/shruti-dogra-5b03176b",
-  "photo": "/img/team/shruti-dogra.jpg",
+  "photo": "/img/team/shruti-dogra-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Labour and Employment",
@@ -2810,7 +2810,7 @@ export const PEOPLE = [
   "phone": "+91-80-6954-8770",
   "email": "siddharth.suresh@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/siddharth-suresh-15498923/",
-  "photo": "/img/team/siddharth-suresh.jpg",
+  "photo": "/img/team/siddharth-suresh-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Projects, Energy & Infrastructure",
@@ -2922,7 +2922,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "suyash.srivastava@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/suyash-srivastava-b49952245/",
-  "photo": "/img/team/suyash-srivastava.jpg",
+  "photo": "/img/team/suyash-srivastava-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Labour and Employment",
@@ -2985,7 +2985,7 @@ export const PEOPLE = [
   "phone": "+91-22-6152-6000",
   "email": "vikrantsingh.negi@dsklegal.com",
   "linkedin": "",
-  "photo": "/img/team/vikrant-singh-negi.jpg",
+  "photo": "/img/team/vikrant-singh-negi-2.jpg",
   "practices": [
    "Crisis Management",
    "Dispute Resolution",
@@ -3051,7 +3051,7 @@ export const PEOPLE = [
   "phone2": "+971(50) 4504026",
   "email": "vinodh.kumar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/vinodhnair/?originalSubdomain=ae",
-  "photo": "/img/team/vinodh-kumar.jpg",
+  "photo": "/img/team/vinodh-kumar-2.jpg",
   "practices": [
    "Corporate & Commercial Laws",
    "General Corporate Advisory",
@@ -3102,7 +3102,7 @@ export const PEOPLE = [
   "phone": "+91 99700 45970",
   "email": "abhishek.tilak@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/abhishektilak/",
-  "photo": "/img/team/abhishek-tilak.jpg",
+  "photo": "/img/team/abhishek-tilak-2.jpg",
   "practices": [
    "Direct Taxation (Domestic, International & Transfer Pricing)",
    "Dispute Resolution",
@@ -3269,7 +3269,7 @@ export const PEOPLE = [
   "phone": "+91 96655 60628",
   "email": "anisha.kumar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/anisha-kumar-b70b896a/",
-  "photo": "/img/team/anisha-kumar.jpg",
+  "photo": "/img/team/anisha-kumar-2.jpg",
   "practices": [
    "Restructuring and Insolvency",
    "Banking and Finance",
@@ -3375,7 +3375,7 @@ export const PEOPLE = [
   "phone": "+91 9820674983",
   "email": "gauri.jagtap@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/gauri-vaidya-jagtap-a633618b/",
-  "photo": "/img/team/gauri-jagtap.jpg",
+  "photo": "/img/team/gauri-jagtap-2.jpg",
   "practices": [
    "Real Estate",
    "Private Clients"
@@ -3417,7 +3417,7 @@ export const PEOPLE = [
   "phone": "+91 8860319907",
   "email": "hema.patnaik@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/hema-patnaik-a911b517/",
-  "photo": "/img/team/hema-priyadarshini-patnaik.jpg",
+  "photo": "/img/team/hema-priyadarshini-patnaik-2.jpg",
   "practices": [
    "Corporate and Securities"
   ],
@@ -3470,7 +3470,7 @@ export const PEOPLE = [
   "phone": "+91-80-6954-8770",
   "email": "aravind.k@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/aravind-karunakaran-97a840100/?originalSubdomain=in",
-  "photo": "/img/team/k-aravind.jpg",
+  "photo": "/img/team/k-aravind-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Technology",
@@ -3580,7 +3580,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "prem.anand@dsklegal.com",
   "linkedin": "https://in.linkedin.com/in/kumar-prem-anand-67b62034",
-  "photo": "/img/team/kumar-prem-anand.jpg",
+  "photo": "/img/team/kumar-prem-anand-2.jpg",
   "practices": [
    "Labour and Employment",
    "Dispute Resolution",
@@ -3638,7 +3638,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "mahip.singh@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/mahip-singh-sikarwar-8ba44674/",
-  "photo": "/img/team/mahip-singh-sikarwar.jpg",
+  "photo": "/img/team/mahip-singh-sikarwar-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Private Clients",
@@ -3793,7 +3793,7 @@ export const PEOPLE = [
   "phone": "+91 9819578408",
   "email": "meghana.joshi@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/meghanajoshikulkarni/",
-  "photo": "/img/team/meghana-joshi.jpg",
+  "photo": "/img/team/meghana-joshi-2.jpg",
   "practices": [
    "Real Estate"
   ],
@@ -3834,7 +3834,7 @@ export const PEOPLE = [
   "phone": "+91 98991 36507",
   "email": "shahan.ulla@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/mohammad-shahan-ulla/",
-  "photo": "/img/team/mohd-shahan-ulla.jpg",
+  "photo": "/img/team/mohd-shahan-ulla-2.jpg",
   "practices": [
    "Dispute Resolution",
    "White Collar Crime",
@@ -3893,7 +3893,7 @@ export const PEOPLE = [
   "phone": "+91 88140 48547",
   "email": "palak.sehgal@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/palak-sehgal-17548b143/",
-  "photo": "/img/team/palak-sehgal.jpg",
+  "photo": "/img/team/palak-sehgal-2.jpg",
   "practices": [
    "Private Equity and Mergers & Acquisitions",
    "Corporate Restructuring and Insolvency",
@@ -3946,7 +3946,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "parinay.vasandani@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/parinay-vasandani-087a08311/",
-  "photo": "/img/team/parinay-vasandani.jpg",
+  "photo": "/img/team/parinay-vasandani-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Private Clients",
@@ -4002,7 +4002,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "payal.sinha@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/payal-sinha-578351ab/",
-  "photo": "/img/team/payal-sinha.jpg",
+  "photo": "/img/team/payal-sinha-2.jpg",
   "practices": [
    "Real Estate",
    "Banking and Finance",
@@ -4052,7 +4052,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "prachi.gupta@dsklegal.com",
   "linkedin": "http://www.linkedin.com/in/prachi-gupta0301",
-  "photo": "/img/team/prachi-gupta.jpg",
+  "photo": "/img/team/prachi-gupta-2.jpg",
   "practices": [
    "Labour and Employment",
    "Corporate and Securities",
@@ -4151,7 +4151,7 @@ export const PEOPLE = [
   "phone": "+91 88060 38868",
   "email": "rajlaxmi.kale@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/rajlaxmi-kale2025/?isSelfProfile=false",
-  "photo": "/img/team/rajlaxmi-kale.jpg",
+  "photo": "/img/team/rajlaxmi-kale-2.jpg",
   "practices": [
    "General Corporate",
    "Corporate and Securities",
@@ -4205,7 +4205,7 @@ export const PEOPLE = [
   "phone": "+91 9167168434",
   "email": "rangam.sharma@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/rangam-sharma-50460854/",
-  "photo": "/img/team/rangam-sharma.jpg",
+  "photo": "/img/team/rangam-sharma-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Crisis Management",
@@ -4310,7 +4310,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "satendra.rai@dsklegal.com",
   "linkedin": "https://in.linkedin.com/in/satendra-kumar-rai-14a19241",
-  "photo": "/img/team/satendra-kumar-rai.jpg",
+  "photo": "/img/team/satendra-kumar-rai-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Dispute Resolution"
@@ -4358,7 +4358,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "siddarth.mehra@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/siddarth-mehra-72311a91/",
-  "photo": "/img/team/siddarth-mehra.jpg",
+  "photo": "/img/team/siddarth-mehra-2.jpg",
   "practices": [
    "Dispute Resolution",
    "Projects, Energy & Infrastructure",
