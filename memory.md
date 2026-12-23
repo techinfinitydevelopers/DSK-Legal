@@ -523,3 +523,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-23: Komal Sutrave
 - Restored as Firm Management with new photo (88 people total; 84 partners + 4). SEED_REV 2026-12-23-firm-mgmt2.
+
+## Build log — 2026-12-23: Hero button
+- Home hero "Office" button renamed "Offices", red like "Explore Practice Areas". Not pushed.
