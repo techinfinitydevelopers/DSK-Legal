@@ -15,7 +15,7 @@ export const SLIDES = [
   '/img/hero-office-1.webp', '/img/hero-office-2.webp', '/img/hero-office-3.webp', '/img/hero-office-4.webp', '/img/hero-office-5.webp', '/img/hero-office-6.webp', '/img/hero-office-7.webp', '/img/hero-office-8.webp', '/img/hero-office-9.webp', '/img/hero-office-10.webp', // office photos, 1920x700
 ];
 const DWELL = 6500;
-const CITIES = ['Mumbai', 'New Delhi', 'Bengaluru', 'Pune', 'Chennai', 'Dubai'];
+const CITIES = ['Mumbai', 'New Delhi', 'Bengaluru', 'Pune', 'Chennai', 'Dubai', 'Abu Dhabi'];
 
 export function Hero2({ data }) {
   const [s, setS] = useState(0);
@@ -104,13 +104,11 @@ export function Values2({ items }) {
           <p className="x-kicker">Foundational Tenets</p>
           <Typewriter text="Our Values" />
         </Reveal>
-        <div className="x-grid3">
+        <div className="x-grid3 x-tenets">
           {items.map((v, i) => (
             <Reveal key={v.n} delay={i * 120}>
               <Spotlight className="x-card">
-                <span className="x-num">{v.n}</span>
                 <h3>{v.title}</h3>
-                <p>{v.text}</p>
               </Spotlight>
             </Reveal>
           ))}
@@ -126,7 +124,6 @@ export function Profile2({ data }) {
       <div className="container x-profile-in">
         <Reveal className="x-pimg">
           <img src="/img/profile-solution.jpg" alt="Two professionals reviewing and signing a legal document beside a statue of Lady Justice and a gavel" width="1200" height="1200" loading="lazy" />
-          <span className="x-badge"><b>2001</b> Est.</span>
         </Reveal>
         <Reveal delay={150}>
           <p className="x-kicker">{data.eyebrow}</p>
@@ -372,8 +369,8 @@ export function CtaBand() {
     <section className="x-band">
       <Mark className="x-band-mk" />
       <div className="container x-band-in">
-        <Typewriter parts={[{ text: 'Have a complex mandate?' }, { text: 'Let’s talk.', as: 'em' }]} />
-        <Magnetic><a className="x-btn x-btn-red" href={`mailto:${siteEmail()}`}>Contact Us <b>→</b></a></Magnetic>
+        <Typewriter parts={[{ text: 'Let’s talk.', as: 'em' }]} />
+        <Magnetic><a className="x-btn x-btn-red" href="/contact">Contact Us <b>→</b></a></Magnetic>
       </div>
     </section>
   );

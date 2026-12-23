@@ -1171,3 +1171,6 @@
 @media (max-width: 900px) { .x-pay { grid-template-columns: 1fr; gap: 30px; } .x-pay-two { grid-template-columns: 1fr; } .x-pay-card, .x-pay-side { padding: 26px; } }
 .x-pp-list.grid .x-pp-av img { object-position: center top; }
 @media (max-width: 320px) { .x-pp-list.grid { grid-template-columns: 1fr; } }
+
+.x-values .x-tenets .x-card { padding: 26px 28px; min-height: 0; text-align: center; }
+.x-values .x-tenets .x-card h3 { margin: 0; }

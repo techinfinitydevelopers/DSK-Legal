@@ -410,3 +410,4 @@ html[data-disclaimer='open'] .cbw { display: none; }
   .cbw-panel { position: fixed; inset: 0; width: auto; max-width: none; height: auto; border-radius: 0; border: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .cbw-panel { animation: none; } .cbw-typing i { animation: none; } .cbw-log { scroll-behavior: auto; } }
+.cbw-links a.cbw-cta { justify-content: center; border-radius: 999px; background: var(--red); border-color: var(--red); color: #fff; }

@@ -93,6 +93,16 @@ const INTENT = {
 };
 
 const menuSectors = () => menu.sectors;
+/** The practice page whose name the visitor typed (e.g. "real estate", "Banking & Finance practice"), else null. */
+function practiceAsked(q, chunks) {
+  const norm = (t) => words(t).filter((w) => !['and', 'the', 'practice', 'area', 'areas', 'law', 'team', 'services'].includes(w)).join(' ');
+  const ask = norm(q);
+  if (!ask) return null;
+  const pages = chunks.filter((c) => c.kind === 'practice' && /^\/practice\//.test(c.url || ''));
+  return pages.find((c) => norm(c.title) === ask)
+    || (ask.split(' ').length <= 6 && !/\b(who|lawyer|partner|contact)\b/.test(ask) && pages.find((c) => ` ${ask} `.includes(` ${norm(c.title)} `)))
+    || null;
+}
 export async function answer(message, cfg = {}) {
   const q = String(message || '').replace(/\s+/g, ' ').trim().slice(0, 300);
   const st = getSettings();
@@ -107,6 +117,9 @@ export async function answer(message, cfg = {}) {
   }
 
   const chunks = await getChunks(); const qw = words(q);
+  // 0) a practice area typed by name: answer with a button to its page
+  const area = practiceAsked(q, chunks);
+  if (area) return { reply: `Here is our ${area.title} practice.`, links: [{ title: `Go to ${area.title}`, url: area.url, button: true }], suggestions: [], found: true, kind: 'practice', matched: area.title };
   // 1) a team member asked for by name
   const named = chunks.find((c) => c.kind === 'person' && words(c.person.name).filter((w) => w.length > 1).every((w) => qw.includes(w)) && words(c.person.name).length >= 2);
   if (named && !/\b(contact|phone|email|call|reach)\b/i.test(q)) {

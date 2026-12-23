@@ -14,7 +14,7 @@ const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 const HOME = [
   ['ticker.label', 'Top ticker — label'], ['ticker.text', 'Top ticker — text'],
   ['hero.eyebrow', 'Hero — eyebrow'], ['hero.title', 'Hero — heading (start)'], ['hero.accent', 'Hero — heading (highlighted word)'], ['hero.titleTail', 'Hero — heading (end)'], ['hero.body', 'Hero — paragraph', 1],
-  ['values.0.title', 'Value 1 — title'], ['values.0.text', 'Value 1 — text', 1], ['values.1.title', 'Value 2 — title'], ['values.1.text', 'Value 2 — text', 1], ['values.2.title', 'Value 3 — title'], ['values.2.text', 'Value 3 — text', 1],
+  ['values.0.title', 'Value 1 — title'], ['values.1.title', 'Value 2 — title'], ['values.2.title', 'Value 3 — title'],
   ['profile.eyebrow', 'Profile — eyebrow'], ['profile.title', 'Profile — heading (start)'], ['profile.accent', 'Profile — heading (highlighted)'], ['profile.titleTail', 'Profile — heading (end)'], ['profile.paras.0', 'Profile — paragraph 1', 1], ['profile.paras.1', 'Profile — paragraph 2', 1], ['profile.link', 'Profile — link label'],
   ['recognition.eyebrow', 'Recognition — eyebrow'], ['recognition.quote', 'Recognition — quote', 1], ['recognition.source', 'Recognition — source'], ['recognition.cta', 'Recognition — button'],
   ['strengths.eyebrow', 'Strengths — eyebrow'], ['strengths.paras.0', 'Strengths — paragraph 1', 1], ['strengths.paras.1', 'Strengths — paragraph 2', 1],

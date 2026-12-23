@@ -513,3 +513,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-22: Archive photo position
 - Team archive grid: 280px columns (no white gap), photo aligned to top (object-position center top).
+
+## Build log — 2026-12-23: Home content changes + chatbot practice buttons
+- At a glance: Abu Dhabi added, 350 Lawyers / 83 Partners; hero eyebrow "Full Service Law Firm". Values: titles only (Excellence, Fairness, Integrity), smaller boxes. "Institutional Profile" -> "Firm Overview", 2001 Est. badge removed, Abu Dhabi in text, "Explore our presence". CTA band now "Let’s talk." -> /contact. Chatbot: practice area name typed -> button link (engine.js practiceAsked).
+- PENDING: approved replacement image for Firm Overview (from Anand Sir). Sheet lists 84 partners; 83 used as instructed.
