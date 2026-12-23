@@ -520,3 +520,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-23: Firm Management people
 - Restored Geetanjali Uday Shinde, Anthony Julies, Sandeep Maurya (old profiles from git history) as Firm Management with new 600px photos. Partner counts on People/Office pages exclude Firm Management. SEED_REV people 2026-12-23-firm-mgmt.
+
+## Build log — 2026-12-23: Komal Sutrave
+- Restored as Firm Management with new photo (88 people total; 84 partners + 4). SEED_REV 2026-12-23-firm-mgmt2.

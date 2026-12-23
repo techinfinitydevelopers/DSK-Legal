@@ -4764,5 +4764,37 @@ export const PEOPLE = [
   "activities": [],
   "matters": [],
   "awards": []
+ },
+ {
+  "slug": "komal-sutrave",
+  "name": "Komal Sutrave",
+  "first": "Komal",
+  "last": "Sutrave",
+  "level": "Firm Management",
+  "office": "Mumbai",
+  "phone": "+91-22-6658-8000",
+  "email": "komal.sutrave@dsklegal.com",
+  "linkedin": "http://www.linkedin.com/in/komal-sutrave",
+  "photo": "/img/team/komal-sutrave-2.jpg",
+  "practices": [],
+  "tags": [],
+  "sectors": [],
+  "education": [
+   "BMS with PG in Tax Management"
+  ],
+  "memberships": [],
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "bio": [
+   "Komal specialises in strategic talent acquisition and legal recruitment. She leverages global networks to secure top professionals, driving the firm’s growth. With expertise in human capital management and technical recruiting, Komal optimizes productivity and career potential for our firm and candidates alike.",
+   "With a rigorous approach to candidate screening and strategic interviewing, Komal identifies exceptional individuals who exceed current requirements and are aligned with firms vision and values. Her specialty in legal recruitment has been instrumental in the firm’s early success, driven by meticulous market research and compensation structuring.",
+   "Komal’s unwavering commitment is to position both firm and candidate for optimal productivity and career potential, harnessing her expertise in human capital management and technical recruiting."
+  ],
+  "activities": [],
+  "matters": [],
+  "awards": []
  }
 ];
