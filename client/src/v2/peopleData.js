@@ -4671,5 +4671,98 @@ export const PEOPLE = [
   "activities": [],
   "matters": [],
   "awards": []
+ },
+ {
+  "slug": "geetanjali-uday-shinde",
+  "name": "Geetanjali Uday Shinde",
+  "first": "Geetanjali",
+  "last": "Shinde",
+  "level": "Firm Management",
+  "office": "Mumbai",
+  "phone": "",
+  "email": "geetanjali.shinde@dsklegal.com",
+  "linkedin": "http://www.linkedin.com/in/geetanjali-shinde-1a570359",
+  "photo": "/img/team/geetanjali-uday-shinde-2.jpg",
+  "practices": [],
+  "tags": [],
+  "sectors": [],
+  "education": [
+   "MSc Psychology"
+  ],
+  "memberships": [],
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "bio": [
+   "Geetanjali brings over two decades of comprehensive HR expertise, with a proven track record in designing and implementing innovative strategies that drive employee engagement, development, and retention. Before joining our team, she was the Head of Corporate HR at Writer Corporation, where she was instrumental in reshaping the organization’s HR framework to be more employee-centric. Under her leadership, Writer saw the adoption of pioneering policies and processes, resulting in significant improvements in talent attraction, employee retention, and overall engagement.",
+   "One of Geetanjali’s hallmark achievements at Writer was leading the digital transformation of HR functions. She introduced a Digital Learning Academy that enhanced skill development through e-learning modules, a cutting-edge Human Resource Management System that streamlined HR processes, and real-time feedback platforms that enabled continuous performance and development tracking.",
+   "Prior to her impactful tenure at Writer Corporation, Geetanjali held strategic HR roles at NSEIT and Tata Consultancy Services, where she further honed her skills in talent management, organizational development, and operational efficiency.",
+   "Geetanjali is a Certified Development Centre Assessor, skilled in creating internal Development Centre forums that identify and nurture high-potential talent. Her commitment to corporate social responsibility and sustainability has been evident throughout her career, with active contributions to CSR initiatives in all her previous organizations. She is also a trained counselor and has earned certification as an Ethics Counsellor from the Tata Management Training Centre, underscoring her dedication to ethical standards and employee well-being.",
+   "Geetanjali’s depth of experience and commitment to creating a supportive, growth-oriented workplace make her an invaluable asset to our HR leadership team."
+  ],
+  "activities": [],
+  "matters": [],
+  "awards": []
+ },
+ {
+  "slug": "anthony-julies",
+  "name": "Anthony Julies",
+  "first": "Anthony",
+  "last": "Julies",
+  "level": "Firm Management",
+  "office": "Delhi",
+  "phone": "+91-11-4661-6666",
+  "email": "julies.anthony@dsklegal.com",
+  "linkedin": "http://www.linkedin.com/in/julies-anthony-054a2844",
+  "photo": "/img/team/anthony-julies-2.jpg",
+  "practices": [],
+  "tags": [],
+  "sectors": [],
+  "education": [
+   "Completed bachelor’s degree (Arts) from University of Delhi."
+  ],
+  "memberships": [],
+  "languages": [],
+  "bio": [
+   "Julies is Manager Admin responsible for Handling the entire administration of the DSK office. Handling all administration issues. Coordinating with different departments for services/payment and contracts. Making and maintaining administrative purchase related system. Coordinating with local authorities for company related legal issues. Monitoring overall office management functions.",
+   "He handles a wide range of tasks that make day-to-day operations efficient and organized. He helps organize schedules, plan meetings, and arrange travel, which supports managers and other staff. Handling budgeting tasks like tracking office supplies, ordering materials, and managing petty cash."
+  ],
+  "activities": [],
+  "matters": [],
+  "awards": []
+ },
+ {
+  "slug": "sandeep-maurya",
+  "name": "Sandeep Maurya",
+  "first": "Sandeep",
+  "last": "Maurya",
+  "level": "Firm Management",
+  "office": "Mumbai",
+  "phone": "+91-22-6658-8000",
+  "email": "sandeep.maurya@dsklegal.com",
+  "linkedin": "https://www.linkedin.com/in/sandeepmaurya86/",
+  "photo": "/img/team/sandeep-maurya-2.jpg",
+  "practices": [],
+  "tags": [],
+  "sectors": [],
+  "education": [
+   "BCA"
+  ],
+  "memberships": [],
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "bio": [
+   "Sandeep Maurya is an experienced IT Infrastructure & Security professional with over 15 years of expertise in managing enterprise IT environments, infrastructure operations, cybersecurity, and technology-driven transformation initiatives. As Manager – Information Technology at DSK Legal, he oversees the organization’s end-to-end IT infrastructure, network security, cloud services, disaster recovery, IT governance, and technology operations across multiple office locations.",
+   "His areas of expertise include hybrid infrastructure management (On-Premises and Microsoft 365 environments), Active Directory administration, enterprise network and firewall security, backup and disaster recovery planning, centralized storage infrastructure, vendor management, IT procurement, and service delivery management.",
+   "He has played a key role in strengthening the organization’s infrastructure capabilities, led critical infrastructure implementations, enterprise backup and recovery strategies, and technology upgrade initiatives while ensuring secure, scalable, and efficient IT operations aligned with organizational requirements. His professional focus remains on building resilient technology environments that support business continuity, operational excellence, and long-term organizational growth."
+  ],
+  "activities": [],
+  "matters": [],
+  "awards": []
  }
 ];

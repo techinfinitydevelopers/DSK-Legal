@@ -517,3 +517,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 ## Build log — 2026-12-23: Home content changes + chatbot practice buttons
 - At a glance: Abu Dhabi added, 350 Lawyers / 83 Partners; hero eyebrow "Full Service Law Firm". Values: titles only (Excellence, Fairness, Integrity), smaller boxes. "Institutional Profile" -> "Firm Overview", 2001 Est. badge removed, Abu Dhabi in text, "Explore our presence". CTA band now "Let’s talk." -> /contact. Chatbot: practice area name typed -> button link (engine.js practiceAsked).
 - PENDING: approved replacement image for Firm Overview (from Anand Sir). Sheet lists 84 partners; 83 used as instructed.
+
+## Build log — 2026-12-23: Firm Management people
+- Restored Geetanjali Uday Shinde, Anthony Julies, Sandeep Maurya (old profiles from git history) as Firm Management with new 600px photos. Partner counts on People/Office pages exclude Firm Management. SEED_REV people 2026-12-23-firm-mgmt.

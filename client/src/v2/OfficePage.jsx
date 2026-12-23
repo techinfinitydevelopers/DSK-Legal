@@ -24,7 +24,7 @@ const Row = ({ k, children }) => <div className="x-of-row"><dt>{k}</dt><dd>{chil
 
 function Office({ o }) {
   const pc = o.peopleCity ?? o.city;
-  const team = pc ? PEOPLE.filter((p) => p.office === pc).length : 0;
+  const team = pc ? PEOPLE.filter((p) => p.office === pc && p.level !== 'Firm Management').length : 0;
   const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.mapQuery)}`;
   // structured data so search engines can show the office address and phone
   useEffect(() => {

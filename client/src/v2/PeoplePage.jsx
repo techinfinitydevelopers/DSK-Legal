@@ -99,7 +99,7 @@ function Directory() {
         <div className="container">
           <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>People</b></nav>
           <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'People', as: 'em' }]} />
-          <p>{PEOPLE.length} partners across our offices in India and the UAE. Search by name, practice, sector or office.</p>
+          <p>{PEOPLE.filter((p) => p.level !== 'Firm Management').length} partners across our offices in India and the UAE. Search by name, practice, sector or office.</p>
           <form className="x-pp-search" role="search" onSubmit={(e) => e.preventDefault()}>
             <input maxLength={100} value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
             {f.q && <button type="button" className="x-pp-x" onClick={() => set('q', '')} aria-label="Clear search">×</button>}
