@@ -526,3 +526,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-23: Hero button
 - Home hero "Office" button renamed "Offices", red like "Explore Practice Areas". Not pushed.
+
+## Build log — 2026-12-24: Partner photos batch 2
+- 25 photos from "22.12.2026 - DSK - Partner Images 2" (img/team/<slug>-3.jpg). Kirat Singh Nagra and Viral Rathod skipped (earlier instruction). Chirag Jain has no new photo. SEED_REV people 2026-12-24-photos.

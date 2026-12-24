@@ -46,7 +46,7 @@ async function defaults(name) {
 
 const cache = {};
 /** Bump a value to push new built-in content (people / practice lists) to sites that already saved a copy. */
-const SEED_REV = { people: '2026-12-23-firm-mgmt2', practice: '2026-12-17-partners' };
+const SEED_REV = { people: '2026-12-24-photos', practice: '2026-12-17-partners' };
 export async function collection(name) {
   if (cache[name]) return cache[name];
   let data = readJson(name, null);
