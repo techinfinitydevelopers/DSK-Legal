@@ -1795,7 +1795,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "kirat.nagra@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/kirat-nagra-b8465848/",
-  "photo": "/img/team/kirat-singh-nagra.jpg",
+  "photo": "/img/team/kirat-singh-nagra-3.jpg",
   "practices": [
    "Crisis Management",
    "Dispute Resolution",
@@ -4535,7 +4535,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "viral.rathod@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/viral-rathod-a1b7345/",
-  "photo": "/img/team/viral-rathod.jpg",
+  "photo": "/img/team/viral-rathod-3.jpg",
   "practices": [
    "Real Estate",
    "Dispute resolution",

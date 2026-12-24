@@ -541,3 +541,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Archive photo position like UAE site
 - .x-pp-list.grid photo object-position center 70% (matches dsk-legal-uae /people); checked 88 crops. Not pushed.
+
+## Build log — 2026-12-24: Kirat and Viral photos
+- User approved uploading new photos of Kirat Singh Nagra and Viral Rathod (earlier "do not upload" lifted). SEED_REV people 2026-12-24-kirat-viral. Only Chirag Jain still has an old photo. Not pushed.
