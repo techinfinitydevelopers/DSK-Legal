@@ -1169,7 +1169,7 @@
 .x-pay-help { margin: 28px 0 0; font-size: 14px; opacity: .8; }
 .x-pay-help a { color: #fff; text-decoration: underline; }
 @media (max-width: 900px) { .x-pay { grid-template-columns: 1fr; gap: 30px; } .x-pay-two { grid-template-columns: 1fr; } .x-pay-card, .x-pay-side { padding: 26px; } }
-.x-pp-list.grid .x-pp-av img { object-position: center top; }
+.x-pp-list.grid .x-pp-av img { object-position: center 55%; }
 @media (max-width: 320px) { .x-pp-list.grid { grid-template-columns: 1fr; } }
 
 .x-values .x-tenets .x-card { padding: 26px 28px; min-height: 0; text-align: center; }

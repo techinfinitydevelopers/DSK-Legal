@@ -529,3 +529,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Partner photos batch 2
 - 25 photos from "22.12.2026 - DSK - Partner Images 2" (img/team/<slug>-3.jpg). Kirat Singh Nagra and Viral Rathod skipped (earlier instruction). Chirag Jain has no new photo. SEED_REV people 2026-12-24-photos.
+
+## Build log — 2026-12-24: Archive photos moved up
+- .x-pp-list.grid photo object-position center 55% (faces higher, less headroom); checked all 88 crops, no heads cut. Not pushed.
