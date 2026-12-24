@@ -14,6 +14,7 @@ import { PHOTO_FOCUS } from './photoFocus.js';
  * /people/:slug — profile page. Data: v2/peopleData.js (from dsklegal.com/team-member).
  */
 const PAGE = 12;
+const byName = (p) => p.name.replace(/^Dr\.\s*/i, ''); // honorifics don't affect the order
 const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const SORTS = { level: 'Designation', office: 'Office', surname: 'Surname' };
 const KEYS = ['q', 'letter', 'practice', 'office', 'level', 'sort', 'view'];
@@ -83,7 +84,7 @@ function Directory() {
       (!f.level || p.level === f.level));
     const by = f.sort || 'level';
     const cmp = {
-      level: (a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.last.localeCompare(b.last),
+      level: (a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || byName(a).localeCompare(byName(b)),
       office: (a, b) => a.office.localeCompare(b.office) || a.last.localeCompare(b.last),
       surname: (a, b) => a.last.localeCompare(b.last) || a.first.localeCompare(b.first),
     }[by];
@@ -100,7 +101,7 @@ function Directory() {
         <div className="container">
           <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>People</b></nav>
           <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'People', as: 'em' }]} />
-          <p>{PEOPLE.filter((p) => p.level !== 'Firm Management').length} partners across our offices in India and the UAE. Search by name, practice, sector or office.</p>
+          <p>{PEOPLE.filter((p) => p.level !== 'Firm Management' && p.level !== 'Counsel').length} partners across our offices in India and the UAE. Search by name, practice, sector or office.</p>
           <form className="x-pp-search" role="search" onSubmit={(e) => e.preventDefault()}>
             <input maxLength={100} value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
             {f.q && <button type="button" className="x-pp-x" onClick={() => set('q', '')} aria-label="Clear search">×</button>}
@@ -120,7 +121,7 @@ function Directory() {
             <div className="x-pp-filters">
               <Select label="Practice area" value={f.practice} onChange={(v) => set('practice', v)} options={PRACTICES} />
               <Select label="Office" value={f.office} onChange={(v) => set('office', v)} options={OFFICES} />
-              <Select label="Designation" value={f.level} onChange={(v) => set('level', v)} options={LEVELS} />
+              <Select label="Designation" value={f.level} onChange={(v) => set('level', v)} options={LEVELS.filter((l) => PEOPLE.some((p) => p.level === l))} />
               {active && <button className="x-pp-clear" onClick={clear}>Clear all</button>}
             </div>
             <div className="x-pp-tools">

@@ -1,7 +1,7 @@
 // DSK Legal team directory for /v2/people — sourced from dsklegal.com/team-member and each /team/<slug> profile
 // (scraped 2026-11-03). Photos are local copies in public/img/team/<slug>.jpg.
 
-export const LEVELS = ["Managing Partner","Deputy Managing Partner","Partner","Associate Partner","Firm Management"];
+export const LEVELS = ["Managing Partner","Deputy Managing Partner","Partner","Associate Partner","Counsel","Firm Management"];
 export const OFFICES = ["Bengaluru","Chennai","Delhi","Dubai","Mumbai","Pune"];
 export const PRACTICES = ["Banking and Finance","Competition & Antitrust","Corporate and Securities","Crisis Management","Dispute Resolution","Intellectual Property","International Trade and Customs","Labour and Employment","Media, Entertainment and Sports","Private Clients","Projects, Energy, and Infrastructure","Real Estate","Technology","White Collar Crime"];
 

@@ -564,3 +564,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Contact page office links
 - City names on /contact link to /offices/<slug>; phone numbers (tel: links) now come from officeData.js. Changed: Pune, Dubai, Abu Dhabi (and Chennai format). Home page cards still show old numbers from server/data/home.js (to confirm). Not pushed.
+
+## Build log — 2026-12-24: People page order
+- Order: Managing Partner, Deputy MP, Partner, Associate Partner, Counsel, Firm Management; A-Z by name within each ("Dr." ignored). "Counsel" added to LEVELS (no one yet; filter hides empty designations). Verified on localhost, 88 cards. Not pushed.
