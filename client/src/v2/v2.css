@@ -862,6 +862,8 @@
 .x-ct-offices b { font: 600 18px var(--serif); color: var(--ink); }
 .x-ct-offices a, .x-ct-offices span { color: #666; }
 .x-ct-offices a:hover { color: var(--red); }
+.x-ct-offices b a { color: var(--ink); text-decoration: none; }
+.x-ct-offices b a:hover { color: var(--red); }
 .x-ct-mail small { display: block; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #999; margin-bottom: 4px; }
 .x-ct-mail a { font: 600 20px var(--serif); color: var(--red); }
 @media (max-width: 960px) {

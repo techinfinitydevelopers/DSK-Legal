@@ -2,6 +2,7 @@ import { siteEmail } from '../seo.js';
 import PageShell, { PageHero } from './PageShell.jsx';
 import { Reveal } from '../hooks.jsx';
 import ContactForm from './ContactForm.jsx';
+import { OFFICES } from './officeData.js';
 
 /**
  * /contact — "Get in touch" form (name, phone, email, message) from dsklegal.com/contact, plus office numbers.
@@ -35,9 +36,17 @@ function Contact({ cities }) {
           <Reveal delay={150}>
             <p className="x-kicker">Our offices</p>
             <ul className="x-ct-offices">
-              {cities.map((c) => (
-                <li key={c.city}><b>{c.city}</b>{/\d/.test(c.note) ? <a href={`tel:${c.note.replace(/[^\d+]/g, '')}`}>{c.note}</a> : <span>{c.note}</span>}</li>
-              ))}
+              {cities.map((c) => {
+                // the office page holds the confirmed number; the first match for a city is its main office
+                const office = OFFICES.find((o) => o.city === c.city);
+                const phone = office?.phone || c.note;
+                return (
+                  <li key={c.city}>
+                    <b>{office ? <a href={`/offices/${office.slug}`}>{c.city}</a> : c.city}</b>
+                    {/\d/.test(phone) ? <a href={`tel:${phone.replace(/[^\d+]/g, '')}`}>{phone}</a> : <span>{phone}</span>}
+                  </li>
+                );
+              })}
             </ul>
             <p className="x-ct-mail"><small>Email</small><a href={`mailto:${siteEmail()}`}>{siteEmail()}</a></p>
           </Reveal>

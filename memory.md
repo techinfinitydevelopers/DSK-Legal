@@ -561,3 +561,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Chirag Jain photo
 - New photo chirag-jain-2.jpg + crop entry in photoFocus.js. SEED_REV people 2026-12-24-chirag. All active partners now have new photos. Not pushed.
+
+## Build log — 2026-12-24: Contact page office links
+- City names on /contact link to /offices/<slug>; phone numbers (tel: links) now come from officeData.js. Changed: Pune, Dubai, Abu Dhabi (and Chennai format). Home page cards still show old numbers from server/data/home.js (to confirm). Not pushed.
