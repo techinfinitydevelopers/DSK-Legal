@@ -6,6 +6,7 @@ import { Loader } from './Mark.jsx';
 import { CtaBand } from './Sections2.jsx';
 import { Typewriter } from './Typewriter.jsx';
 import { PEOPLE, LEVELS, OFFICES, PRACTICES } from './peopleData.js';
+import { PHOTO_FOCUS } from './photoFocus.js';
 
 /**
  * /people — team directory modelled on bakermckenzie.com/en/people: keyword search, A–Z surname filter,
@@ -29,7 +30,7 @@ function Avatar({ p, className = '' }) {
   const [ok, setOk] = useState(true);
   return (
     <span className={`x-pp-av ${className}`} aria-hidden="true">
-      {ok && p.photo ? <img src={p.photo} alt={mediaAlt(p.photo, [p.name, p.level].filter(Boolean).join(', '))} loading="lazy" onError={() => setOk(false)} /> : initials(p)}
+      {ok && p.photo ? <img src={p.photo} style={PHOTO_FOCUS[p.photo] === undefined ? undefined : { objectPosition: `center ${PHOTO_FOCUS[p.photo]}%` }} alt={mediaAlt(p.photo, [p.name, p.level].filter(Boolean).join(', '))} loading="lazy" onError={() => setOk(false)} /> : initials(p)}
     </span>
   );
 }

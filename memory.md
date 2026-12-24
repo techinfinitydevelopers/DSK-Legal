@@ -544,3 +544,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Kirat and Viral photos
 - User approved uploading new photos of Kirat Singh Nagra and Viral Rathod (earlier "do not upload" lifted). SEED_REV people 2026-12-24-kirat-viral. Only Chirag Jain still has an old photo. Not pushed.
+
+## Build log — 2026-12-24: Per-photo crop on People grid
+- client/src/v2/photoFocus.js sets vertical crop per portrait (head near top, shoulders/arms visible); PeoplePage Avatar applies it. Update the map when a photo is replaced. Not pushed.
