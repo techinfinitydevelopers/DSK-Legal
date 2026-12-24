@@ -25,6 +25,9 @@ export const REGISTRY = [
   { id: 'emaildisclaimer', path: '/email-disclaimer', name: 'Email Disclaimer', metaTitle: 'Email Disclaimer — DSK Legal', metaDescription: 'Confidentiality notice for communications from DSK Legal.' },
 ];
 
+// the admin Pages screen shows the worksheet tags as each page's built-in values
+for (const p of REGISTRY) { const m = SEO_META[p.path]; if (m) { p.metaTitle = m.title; p.metaDescription = m.description; } }
+
 const str = (v, n) => String(v ?? '').trim().slice(0, n);
 const img = (v) => { v = str(v, 400); return !v || /^(https?:\/\/|\/)/i.test(v) ? v : ''; };
 export const savedPages = () => readJson('pages', {});
