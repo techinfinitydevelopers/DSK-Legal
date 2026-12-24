@@ -555,3 +555,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: admin Pages shows worksheet SEO
 - Live descriptions verified 120/120 against seoData.js. Admin Pages still listed old built-in values; REGISTRY now takes them from SEO_META. Not pushed.
+
+## Build log — 2026-12-24: SEO text exactly as worksheet
+- User: only sheet descriptions, matching. Home/About/Contact reverted from the UAE edit to exact sheet wording. Only exception: Akanksha Tiwary says Partner (site designation). Pages without a sheet row keep default text.

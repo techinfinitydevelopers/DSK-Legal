@@ -2,15 +2,15 @@
 export const SEO_META = {
  "/": {
   "title": "Leading Full-Service Law Firm in India - DSK Legal",
-  "description": "DSK Legal is a full-service law firm with offices in Mumbai, New Delhi, Bengaluru, Chennai, Pune, Dubai and Abu Dhabi, practising in corporate, disputes and finance law."
+  "description": "DSK Legal is a full-service Indian law firm with offices in Mumbai, New Delhi, Bengaluru, Chennai and Pune, practising in corporate, disputes and finance law."
  },
  "/about": {
-  "title": "About Us – Full-Service Law Firm in India & UAE | DSK Legal",
-  "description": "About DSK Legal: a full-service law firm whose partners practise across 14 areas of law from offices in five cities in India and in Dubai and Abu Dhabi."
+  "title": "About Us – Full-Service Law Firm Across India | DSK Legal",
+  "description": "About DSK Legal: a full-service Indian law firm whose partners and associate partners practise across 14 areas of law from offices in five cities in India."
  },
  "/contact": {
-  "title": "Contact Us – Law Firm Offices in India & UAE | DSK Legal",
-  "description": "DSK Legal offices in Mumbai, New Delhi, Bengaluru, Chennai, Pune, Dubai and Abu Dhabi, with the firm’s email address and the contact form."
+  "title": "Contact Us – Law Firm Offices in India, 5 Cities | DSK Legal",
+  "description": "DSK Legal office locations in Mumbai (head and litigation offices), New Delhi, Bengaluru, Chennai and Pune, with the firm's email address and the contact form."
  },
  "/practice": {
   "title": "Legal Services in India – Our Practice Areas | DSK Legal",
