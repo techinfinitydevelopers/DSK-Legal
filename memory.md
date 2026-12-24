@@ -532,3 +532,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Archive photos moved up
 - .x-pp-list.grid photo object-position center 55% (faces higher, less headroom); checked all 88 crops, no heads cut. Not pushed.
+
+## Build log — 2026-12-24: Partner profile content
+- Replaced profile content for Chandrima Mitra, Srinivas B.R., Jatin Pore from the supplied PDFs (bio, assignments, awards, practices, sectors, education, memberships, languages). SEED_REV people 2026-12-24-bios. Not pushed.

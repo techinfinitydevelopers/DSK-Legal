@@ -970,25 +970,26 @@ export const PEOPLE = [
   "linkedin": "http://linkedin.com/in/chandrima-mitra-7938034",
   "photo": "/img/team/chandrima-mitra-2.jpg",
   "practices": [
-   "Media and Entertainment",
-   "Intellectual Property Rights",
-   "Dispute Resolution"
+   "Dispute Resolution",
+   "Media & Entertainment",
+   "Intellectual Property"
   ],
   "tags": [
+   "Dispute Resolution",
    "Media, Entertainment and Sports",
-   "Intellectual Property",
-   "Dispute Resolution"
+   "Intellectual Property"
   ],
   "sectors": [
-   "Advertising",
-   "Sports and Gaming"
+   "Sports and Gaming",
+   "Advertising"
   ],
   "education": [
    "Bachelor of Socio-Legal Science and LLB, ILS Law College, Pune University",
    "Welingkar Institute of management Development and Research, Mumbai- PG Diploma in Marketing Management"
   ],
   "memberships": [
-   "The Bar Council of Maharashtra and Goa"
+   "The Bar Council of Maharashtra and Goa",
+   "The Bombay Bar Association"
   ],
   "languages": [
    "English",
@@ -996,26 +997,27 @@ export const PEOPLE = [
    "Bengali"
   ],
   "bio": [
-   "Chandrima is a Partner at the firm’s Mumbai office. She has over 19 years of experience and specialises in Media and Entertainment and Sports and Gaming laws. She has body of extensive experience (she was in-house counsel with a leading Indian studio, UTV Motion Pictures and Disney India) across the spectrum of media and entertainment, and now representing some of India’s most compelling storytellers, producers, and much sought after talent and performers. Her focus has been on providing commercial-legal advice and finding practical solutions for all stakeholders involved in this business, in order to avoid the exposure to the stakeholders, which is high and almost always immediate.",
+   "Chandrima is a Partner at the firm’s Mumbai office. She has over 21 years of experience and specializes in Media and Entertainment, Advertising, and Sports and Gaming laws. She has body of extensive experience (she was in-house counsel with a leading Indian studio, UTV Motion Pictures and Disney India) across the spectrum of media and entertainment, and now representing some of India’s most compelling storytellers, producers, and much sought after talent and performers. Her focus has been on providing commercial-legal advice and finding practical solutions for all stakeholders involved in this business, in order to avoid the exposure to the stakeholders, which is high and almost always immediate.",
    "In this ever evolving world of Indian media, entertainment, sports and gaming it is critical to be able to negotiate the daily challenges of the business as well as find out of the box solves and represent what is best for the stakeholder as well as try to establish good industry precedents. She has been involved extensively in advising, structuring and negotiating deals across domestic and international players both in the entertainment as well as sports and gaming space.",
    "Chandrima has done both her Bachelor of Socio-Legal Science and LL.B. from ILS Law College, Pune University. She has also done PG Diploma in Marketing Management from Welingkar Institute of Management Development and Research, Mumbai."
   ],
   "activities": [],
   "matters": [
-   "Acted as counsels for “Laapataa Ladies” and “Santosh” which have been selected as India and UK’s entry to the Oscars 2025, in the Best International Feature Film category.",
-   "Representing Mrs. Kareena Kapoor Khan and Mr. Amitabh Bachchan in transactions relating to endorsement and ownership of a team in the upcoming Indian Street Premier League.",
-   "Successfully representing Mr. Karan Johar in Suit before the Hon’ble Bombay High Court to protect his name and personality rights against misuse.",
-   "Successfully represented Red Chillies Entertainments Pvt. Ltd in an anti-piracy suit filed before Delhi High Court against over 13000 rogue/non-compliant social media handles/web pages and restraining them from infringing the film “Jawan”",
-   "Representing Mr. Salman Khan and Salman Khan Ventures Private Limited in a defamation Suit filed before Bombay City Civil Court against Mr. Kamaal R. Khan. The Court passed an interim injunction against Mr. Kamaal R Khan restraining him from making any derogatory or defamatory remarks against Mr. Salman Khan and Salman Khan Ventures Private Limited, their business associations, their present and future projects, etc on any social media platforms."
+   "Advised B62 Studios on production and legal matters for the films Dhurandhar and Dhurandhar: The Revenge, including drafting and reviewing production agreements, music and synchronisation rights, script review and screening clearances, and marketing arrangements, including in-film and out-of-film product placements and brand integrations.",
+   "Represented Mr. Aditya Dhar in a defamation suit seeking injunctive and other reliefs against false, defamatory and derogatory statements allegedly made by Santosh Kumar during a recorded press meet circulated on YouTube.",
+   "Represented Mr. Hrithik Roshan before the Delhi High Court and secured interim injunctions restraining various defendants, including John Doe defendants, from unauthorised exploitation of his personality and publicity rights.",
+   "Represents Mr. Salman Khan in multiple consumer-related litigations across India, including proceedings before District Consumer Disputes Redressal Commissions and the National Consumer Disputes Redressal Commission (NCDRC). Also advising Mr. Salman Khan on brand endorsement transactions, including his endorsement arrangement.",
+   "Advised Red Chillies Entertainment on script review and screening clearances for its web series The Ba*ds of Bollywood and film Kartavya, product placements and brand integrations, and drafting and negotiation of production agreements. Also advising, Mr. Shah Rukh Khan on brand endorsement transactions."
   ],
   "awards": [
    "Ranked as a “Leading Lawyer” by Media Law International (MLI) 2026 rankings.",
+   "Ranked as a Highly Recommended Lawyer By Lexology Index Client Choice 2027",
    "Ranked as a “Leading Individual” by Legal500 Asia-Pacific 2026 rankings.",
    "Ranked as a “Notable Practitioner” by Asialaw Leading Lawyers 2026 rankings.",
    "Ranked by Chambers Asia-Pacific 2026 rankings.",
    "Ranked as a ‘Leading Lawyer’ by Legal Era Leading Lawyers Rankings 2025.",
    "Ranked as one of the India’s Rising Stars 2021 by Asian Legal Business.",
-   "Ranked as one if the India’s top TMT / Fintech lawyer 2023 by Asian Legal Business.",
+   "Ranked as one of the India’s top TMT / Fintech lawyer 2023 by Asian Legal Business.",
    "Enlisted in the Legal Powerlist 2021 as Top 100 Lawyers (Above 10 years’ experience) by Forbes India."
   ]
  },
@@ -1471,7 +1473,8 @@ export const PEOPLE = [
    "Infrastructure",
    "Financial Services",
    "Private Equity",
-   "Healthcare and Pharmaceuticals"
+   "Healthcare and Pharmaceuticals",
+   "Estate Succession"
   ],
   "education": [
    "Solicitor, Bombay Incorporated Law Society",
@@ -1487,19 +1490,22 @@ export const PEOPLE = [
    "Marathi"
   ],
   "bio": [
-   "Jatin is associated with the firm for over 18 years. Jatin is a Solicitor & LL.M with 26 years of experience, being a trusted advisor to various Indian and foreign clients as also high net worth individuals. He regularly assists, advises and represents clients before diverse tribunals and courts in disputes arising out of commercial transactions, Joint Ventures, private equity investments, FDIs, Shareholders Agreements, lending, supply contracts, contract manufacturing, real estate transactions and other transactions. He has successfully advised and represented various PE funds /VC funds / investors / promoters/ in relation to exits / liquidation of investments. Jatin’s drafting skills, hands on approach and past experience as a transactional lawyer is deeply appreciated by clients in complex disputes. He is invited to speak on ADR by different trade associations and organizations such as ACAAI, IIAC – Taiwan Chamber of Commerce, CMAI and others."
+   "Jatin has been associated with the Firm for over 20 years. A Solicitor and LL.M. with 28 years of experience, he is a trusted advisor to Indian and international clients, as well as high-net-worth individuals.",
+   "He regularly advises and represents clients before courts and tribunals (including in Adhoc and Institutional Arbitrations) in disputes arising from commercial transactions, lending, joint ventures, private equity investments (domestic and foreign), shareholder agreements, supply contracts, contract manufacturing, real estate transactions and succession of estate. He has also advised and represented funds, investors and promoters in matters relating to exits and the liquidation of investments.",
+   "Clients in complex disputes value his drafting skills, hands-on approach, and background as a transactional lawyer. He is a regular speaker on alternative dispute resolution at various forums such as ACAAI, the IIAC–Taiwan Chamber of Commerce, and CMAI."
   ],
   "activities": [],
   "matters": [
-   "Advising and representing a prominent pharmaceutical company in SIAC arbitration against the contract manufacturer in a dispute arising out of a multiparty agreement for manufacture and purchase of certain medicine, where the claim amount is to the tune of INR 1000 Crores.",
-   "Successfully appeared and assisted International Private equity Fund in arbitration against Indian real estate company and also representing in enforcement proceedings arising therefrom for recovery of sum exceeding INR. 900 Crores.",
-   "Advising, assisting, and representing a leading infrastructure company to defend the proceedings initiated by the counter party to challenge the Arbitral Awards in aggregate awarding approximately Rs. 500 crores arising out a construction contract.",
-   "Successfully advised and assisted International Private equity Fund in SIAC arbitration against Indian Infrastructure group and also representing in enforcement proceedings arising therefrom for recovery of sum exceeding INR. 250 Crores.",
-   "Advised, assisted and represented client in the litigation against SEBI before the SAT and Supreme Court of India involving about INR 25,000 Crores."
+   "Advising and representing a leading pharmaceutical company in a SIAC arbitration against its contract manufacturer, arising from a multiparty agreement, with claim value of approximately INR 10,000 crore.",
+   "Advising and representing an international private equity fund in arbitration against an Indian real estate company, and in the ensuing enforcement proceedings for recovery of over INR 1,000 crore. Issues decided in the matter include appealability of the orders in execution of an Award and permissibility of appointment of the receiver outside original jurisdiction of the high court.",
+   "Advising and representing a leading infrastructure company in defending challenges to arbitral awards exceeding approximately INR 600 crore, arising from a construction contract.",
+   "Advising and representing client in a SIAC arbitration against an Indian infrastructure group, and in the related enforcement proceedings for recovery of over INR 300 crore. The issues involved important question of requirement of RBI permission for remittance of damages abroad.",
+   "Advising and representing a client in proceedings against SEBI before the Securities Appellate Tribunal and the Supreme Court of India, involving approximately INR 25,000 crore."
   ],
   "awards": [
-   "Ranked as ‘Litigation Star’, 2023 and 2024 by Benchmark Litigation Asia-Pacific",
-   "Ranked as ‘Recommended Lawyer’, 2021, 2022, 2023 and 2024 by Legal 500 Asia-Pacific"
+   "“Litigation Star” by Benchmark Litigation Asia-Pacific (2023 to 2026)",
+   "“Recommended Lawyer” by The Legal 500 Asia-Pacific (2021, 2022, 2023, 2024, 2026)",
+   "Ranked by Chambers and Partners Asia-Pacific (2024 to 2026)"
   ]
  },
  {
@@ -2885,9 +2891,11 @@ export const PEOPLE = [
    "Power – Renewable and Non-Renewable Energy"
   ],
   "education": [
+   "BA. LLB (Hons.)"
+  ],
+  "memberships": [
    "B.A. L.L.B; Bangalore University"
   ],
-  "memberships": [],
   "languages": [
    "English",
    "Hindi",
@@ -2895,21 +2903,26 @@ export const PEOPLE = [
    "Telugu"
   ],
   "bio": [
-   "Srinivas B. R. has more than two decades of legal experience in the real estate sector. He advises on structuring real estate transactions, foreign direct investments in real estate and has extensive experience in corporate transactions in real estate sector. Srinivas has in-depth understanding of the title / development related issues in real estate transactions as well as the understanding of requirements in corporate law compliance. This unique knowledge has enabled him to provide solutions to various structure related issues and resolve investment roadblocks.Srinivas advises various funds and investors in their debt and investment transactions, particularly in the real estate sector. The clients also seek counsel from Srinivas to structure their arrangements for equity participation, for partnership arrangements, for collaborative engagements and the like. Srinivas has extensive experience in advising clients in infrastructure projects, power sector, industrial hub developments, build to suit arrangements, complex lease transactions, etc.His main areas of practice also include corporate law, mergers & acquisitions, renewable energy, infrastructure projects, intellectual property issues and employment law. In the fintech sector, Srinivas advises clients on service agreements and regulatory matters."
+   "Srinivas B. R. has more than 25 years legal experience.",
+   "Srinivas advises on structuring real estate transactions, foreign direct investments in real estate and has extensive experience in corporate transactions in real estate sector. Srinivas has in-depth understanding of the title / development related issues in real estate transactions as well as the understanding of requirements in corporate law compliance. This unique knowledge has enabled him to provide solutions to various structure related issues and resolve investment roadblocks.",
+   "Srinivas advises various funds and investors in their debt and investment transactions, particularly in the real estate sector. The clients also seek counsel from Srinivas to structure their arrangements for equity participation, for partnership arrangements, for collaborative engagements and the like.",
+   "Srinivas has extensive experience in advising clients in infrastructure projects, power sector, industrial hub developments, build to suit arrangements, complex lease transactions, etc. His main areas of practice also include infrastructure projects, intellectual property issues and employment law. In the fintech sector, Srinivas advises clients on service agreements and regulatory matters."
   ],
   "activities": [],
   "matters": [
-   "Advised the client in a built-to-suit lease transaction for development of the largest built-to-suit space in Bangalore (1.5 million square feet). The lessee in the transaction is Goldman Sachs.",
-   "Advised Prestige Group and Century Group (both being very prominent developers in the State of Karnataka) in the establishment of a commercial hub at Bangalore. The transaction is unique because the arrangement was given effect through a special purpose partnership venture between the said two entities.",
-   "Advised and assisted CapitaLand in relation to its investment in a forward purchase transaction for acquisition of 1 million square feet of built-up area in an IT Park to be created, at Outer Ring Road, Bangalore, India (‘Transaction’). The Transaction comprises a mix of debt and equity investment.",
-   "Advised Aeques group of entity(ies) in the: (i) establishment of a toy manufacturing cluster at Koppal, Karnataka; and (ii) establishment of a consumer durable manufacturing cluster at Gadag, Karnataka. The advisory included regulatory advise, title due diligence and advise on tenancy arrangements. These projects are being established in about 600 Acres of land in Rural Karnataka.",
-   "Advised various clients in the establishment of multiple commercial complexes at the Aerospace and Hardware Park, Bangalore (located adjacent to the Bangalore International Airport). The Aerospace and Hardware Park forms part of the industrial hub developed by Karnataka Industrial Areas Development Board."
+   "In structuring real estate transactions, Srinivas has advised in FDI investments / FPI Investments, forward purchase agreements, complex arrangements each involving foreign equity-foreign debt-joint development & lease arrangements. Some of the clients advised in this area include Mitsubishi Group, CapitaLand, SMBC Group, Aditya Birla, Godrej Properties, etc.",
+   "Srinivas has pioneered the legal advisory for investment arrangements in Industrial Board allotted lands for industrial and residential development. This model involves revenue and area sharing of development between the developer and allottee of the land under a partnership model, within the ambit of the Industrial Board regulations.",
+   "The key clients in real estate development include: Prestige Group, Goyal Hariyana Group, White Oaks, Maia Group, Godrej Properties, Sattva Group, Brigade Group, Puravankara Group, Embassy Group, Lodha Developers etc.",
+   "Srinivas played a key role in the Goldman Sachs built to suit development by Kalyani Developers. Also, he has advised Grade A Developers and tenants in several complex lease arrangements and warehouse licenses. Some of the clients in this sector include: Prestige, Goyal Hariyana Group, Sumadhura Group etc on the lessor side and on the lessee side include ITPL, Aequs Group, Iron Mountain Group etc.",
+   "On the debt side of practice, Srinivas regularly advises various clients including HDFC Capital, Motilal Oswal, ICICI Ventures, Axis Venture Fund, SMBC Group, Aranya Capital, etc.",
+   "Srinivas regularly advises Emmvee Group in the power sector, Slice Pay in fintech & banking, SA Global in SAAS documentation, Quest Global & Aequs Group in M&A / General Corporate advisory and the same clients in their employment related matters."
   ],
   "awards": [
+   "Ranked as “Leading Partner” by the Legal 500 Asia Pacific 2026 ranking.",
+   "Ranked as a “Distinguished Practitioner” by the Asialaw Leading Lawyers 2026 and 2025 rankings.",
    "Ranked as a Band 2 lawyer by Chambers Asia-Pacific 2023.",
    "Recognised by India Business Law Journal’s The A-List 2023, comprising of 100 A-List Lawyers and 50 Legal Icons.",
-   "Ranked as a “Distinguished Practitioner” by the Asialaw Leading Lawyers 2025 rankings.",
-   "Enlisted in the Legal Powerlist 2021 and 2022 as one of the Top 100 Lawyers (Above 10 years’ experience) by Forbes India."
+   "Enlisted in the Legal Powerlist 2022 and 2021 as one of the Top 100 Lawyers (Above 10 years’ experience) by Forbes India."
   ]
  },
  {
