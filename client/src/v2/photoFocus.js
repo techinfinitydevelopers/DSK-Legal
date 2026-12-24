@@ -1,6 +1,7 @@
 // Vertical crop for each portrait in the square People grid: head just below the top edge, so shoulders and arms show.
 // A photo not listed here uses the default in v2.css. Measured per image; update when a photo is replaced.
 export const PHOTO_FOCUS = {
+ "/img/team/chirag-jain-2.jpg": 59,
  "/img/team/anand-desai-2.jpg": 75,
  "/img/team/sajit-suvarna-2.jpg": 81,
  "/img/team/abdullah-hussain-3.jpg": 65,

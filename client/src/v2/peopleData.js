@@ -1031,7 +1031,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "chirag.jain@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/jainchirag91/",
-  "photo": "/img/team/chirag-jain.jpg",
+  "photo": "/img/team/chirag-jain-2.jpg",
   "practices": [
    "Corporate and Securities",
    "Technology",

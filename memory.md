@@ -558,3 +558,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: SEO text exactly as worksheet
 - User: only sheet descriptions, matching. Home/About/Contact reverted from the UAE edit to exact sheet wording. Only exception: Akanksha Tiwary says Partner (site designation). Pages without a sheet row keep default text.
+
+## Build log — 2026-12-24: Chirag Jain photo
+- New photo chirag-jain-2.jpg + crop entry in photoFocus.js. SEED_REV people 2026-12-24-chirag. All active partners now have new photos. Not pushed.
