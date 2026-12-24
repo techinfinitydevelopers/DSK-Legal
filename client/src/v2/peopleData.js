@@ -454,7 +454,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "anjan.dasgupta@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/anjandasgupta/",
-  "photo": "/img/team/anjan-dasgupta-2.jpg",
+  "photo": "/img/team/anjan-dasgupta-4.jpg",
   "practices": [
    "Banking and Finance",
    "Projects, Energy & Infrastructure",
@@ -968,7 +968,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "chandrima.mitra@dsklegal.com",
   "linkedin": "http://linkedin.com/in/chandrima-mitra-7938034",
-  "photo": "/img/team/chandrima-mitra-2.jpg",
+  "photo": "/img/team/chandrima-mitra-4.jpg",
   "practices": [
    "Dispute Resolution",
    "Media & Entertainment",
@@ -1087,7 +1087,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "dinesh.pardasani@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/dinesh-pardasani-4a784886/",
-  "photo": "/img/team/dinesh-pardasani-2.jpg",
+  "photo": "/img/team/dinesh-pardasani-4.jpg",
   "practices": [
    "Dispute Resolution",
    "Projects, Energy & Infrastructure",
@@ -1263,7 +1263,7 @@ export const PEOPLE = [
   "phone": "+91-22-6658-8000",
   "email": "gaurav.mistry@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/gaurav-mistry-257a1182/",
-  "photo": "/img/team/gaurav-mistry-2.jpg",
+  "photo": "/img/team/gaurav-mistry-4.jpg",
   "practices": [
    "Corporate and Securities",
    "Media & Entertainment",
@@ -1968,7 +1968,7 @@ export const PEOPLE = [
   "phone": "+91-11-4661-6666",
   "email": "nakul.batra@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/nakulbatra/",
-  "photo": "/img/team/nakul-batra-2-3.jpg",
+  "photo": "/img/team/nakul-batra-2-4.jpg",
   "practices": [
    "Technology",
    "Corporate and Securities",
@@ -2585,7 +2585,7 @@ export const PEOPLE = [
   "phone": "+91 044 4793 0993",
   "email": "sameena.chatrapathy@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/sameenachatrapathy/",
-  "photo": "/img/team/sameena-chatrapathy-3.jpg",
+  "photo": "/img/team/sameena-chatrapathy-4.jpg",
   "practices": [
    "Corporate and M&A",
    "Private Equity",
@@ -2872,7 +2872,7 @@ export const PEOPLE = [
   "phone": "+91-80-6954-8770",
   "email": "srinivas.br@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/srinivas-b-r-23550017/",
-  "photo": "/img/team/srinivas-b-r-3.jpg",
+  "photo": "/img/team/srinivas-b-r-4.jpg",
   "practices": [
    "Labour and Employment",
    "Projects, Energy & Infrastructure",

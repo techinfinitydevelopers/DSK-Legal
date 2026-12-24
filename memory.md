@@ -535,3 +535,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Partner profile content
 - Replaced profile content for Chandrima Mitra, Srinivas B.R., Jatin Pore from the supplied PDFs (bio, assignments, awards, practices, sectors, education, memberships, languages). SEED_REV people 2026-12-24-bios. Not pushed.
+
+## Build log — 2026-12-24: Revised 7 partner photos
+- Anjan Dasgupta, Chandrima Mitra, Dinesh Pardasani, Gaurav Mistry, Nakul Batra (slug nakul-batra-2), Sameena Chatrapathy, Srinivas B.R. (img/team/<slug>-4.jpg). SEED_REV people 2026-12-24-revised7. Not pushed.
