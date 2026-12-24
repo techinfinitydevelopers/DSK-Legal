@@ -538,3 +538,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Revised 7 partner photos
 - Anjan Dasgupta, Chandrima Mitra, Dinesh Pardasani, Gaurav Mistry, Nakul Batra (slug nakul-batra-2), Sameena Chatrapathy, Srinivas B.R. (img/team/<slug>-4.jpg). SEED_REV people 2026-12-24-revised7. Not pushed.
+
+## Build log — 2026-12-24: Archive photo position like UAE site
+- .x-pp-list.grid photo object-position center 70% (matches dsk-legal-uae /people); checked 88 crops. Not pushed.
