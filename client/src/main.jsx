@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import './styles.css';
 import { Loader } from './v2/Mark.jsx';
 import { applyMeta } from './seo.js';
+import { SEO_META } from './v2/seoData.js';
 import CookieBanner from './components/CookieBanner.jsx';
 import DisclaimerGate from './components/DisclaimerGate.jsx';
 import BackToTop from './components/BackToTop.jsx';
@@ -33,7 +34,11 @@ const applyCms = () => (cmsReady ||= (async () => {
     window.__CUSTOM = c.custom || []; window.__JOBS = Array.isArray(c.jobs) ? c.jobs : undefined; window.__MENU = c.menu || null; window.__FOOTER_MENUS = c.footerMenus || []; window.__SITE = c.site; window.__SEO = c.seo; window.__TEXT = c.texts || {}; window.__FORMS = c.forms || {}; window.__FAQS = c.faqs || []; window.__MEDIA_ALT = c.mediaAlt || {}; applyMeta(c.seo);
     swap(pe.PEOPLE, c.people); swap(pr.PRACTICE_PAGES, c.practice); swap(kn.KNOWLEDGE, c.knowledge); swap(ar.ARTICLES, c.articles);
   } catch { /* keep built-in content */ }
-})());
+})().then(() => {
+  // static hosting has no CMS to supply SEO: use the built-in worksheet tags
+  const meta = !window.__SEO && SEO_META[path || '/'];
+  if (meta) { window.__SEO = meta; applyMeta(meta); }
+}));
 const lazy = (load) => React.lazy(async () => { await applyCms(); return load(); });
 const AppHome = lazy(() => import('./v4/App4.jsx'));
 const AppAwards = lazy(() => import('./v2/AwardsPage.jsx'));

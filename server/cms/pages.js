@@ -3,6 +3,7 @@ import { getSettings } from './settings.js';
 import { menu } from '../data/menu.js';
 import { slugify } from './texts.js';
 import { OFFICES } from '../../client/src/v2/officeData.js';
+import { SEO_META } from '../../client/src/v2/seoData.js';
 
 /** Every fixed page of the site. `heading`/`lede` exist only where the page's hero can be overridden. */
 export const REGISTRY = [
@@ -43,6 +44,16 @@ const plain = (t, n) => String(t ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, 
 
 /** SEO for any URL path: saved page override → built-in default → site default. Detail pages derive from their own content. */
 export async function seoFor(pathname) {
+  const seo = await builtInSeo(pathname);
+  const p = pathname.replace(/\/$/, '') || '/';
+  const meta = SEO_META[p];
+  if (!meta) return seo;
+  const reg = REGISTRY.find((r) => r.path === p);
+  const saved = (reg && savedPages()[reg.id]) || {};
+  return { ...seo, title: saved.metaTitle || meta.title, description: saved.metaDescription || meta.description };
+}
+
+async function builtInSeo(pathname) {
   const st = getSettings();
   const p = pathname.replace(/\/$/, '') || '/';
   const base = { title: '', description: '', ogImage: st.defaultOgImage, noindex: st.noindexSite, intro: null };

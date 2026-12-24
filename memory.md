@@ -547,3 +547,8 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-24: Per-photo crop on People grid
 - client/src/v2/photoFocus.js sets vertical crop per portrait (head near top, shoulders/arms visible); PeoplePage Avatar applies it. Update the map when a photo is replaced. Not pushed.
+
+## Build log — 2026-12-24: SEO meta tags from worksheet
+- client/src/v2/seoData.js: title/description for 120 new-site paths, mapped from old dsklegal.com URLs; server seoFor and static hosting (main.jsx) use it; admin Pages value still wins.
+- Choices: corporate-and-securities row used for that practice; site designations kept (Akanksha Tiwary = Partner); UAE added to Home/About/Contact text; skipped old URLs with no page (art-law, posh, pocso, restructuring, blog, tags, archives, 4 removed people).
+- No rows for: Abu Dhabi, Mumbai litigation office, sector pages, Bapsy Dastur, Rathin Somnath. Not pushed.
